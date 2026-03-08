@@ -1,0 +1,88 @@
+task_id,dealer_id,task_type,due_date,status,notes,priority,owner,sla_days
+TK000001,D001,Retention,2026-04-07,Open,Priority follow-up: restore monthly volume; address competitor/rebate concerns.,Medium,KAM-B,18
+TK000002,D001,Retention,2026-03-24,Open,Priority follow-up: restore monthly volume; address competitor/rebate concerns.,Medium,KAM-D,17
+TK000003,D001,Cross-sell,2026-03-02,In Progress,Introduce wire mesh bundle offer based on purchase history.,Medium,KAM-D,10
+TK000004,D002,Lunch/Dinner,2026-03-22,Open,Standard follow-up task.,Medium,KAM-B,4
+TK000005,D002,Cross-sell,2026-03-25,In Progress,Introduce wire mesh bundle offer based on purchase history.,Medium,KAM-A,7
+TK000006,D002,Cross-sell,2026-03-30,Open,Introduce wire mesh bundle offer based on purchase history.,Medium,KAM-D,7
+TK000007,D003,Site Visit,2026-04-12,Completed,Standard follow-up task.,Low,KAM-C,18
+TK000008,D004,Sales Push,2026-03-17,Completed,Standard follow-up task.,Low,KAM-C,14
+TK000009,D004,Retention,2026-04-07,In Progress,Standard follow-up task.,Medium,KAM-B,14
+TK000010,D005,Birthday,2026-03-09,Completed,Send birthday wish + voucher; propose lunch meeting.,High,KAM-D,9
+TK000011,D005,Retention,2026-03-20,Completed,Standard follow-up task.,Medium,KAM-D,19
+TK000012,D006,Birthday,2026-04-10,Open,Send birthday wish + voucher; propose lunch meeting.,Low,KAM-D,4
+TK000013,D006,Retention,2026-04-03,Completed,Priority follow-up: restore monthly volume; address competitor/rebate concerns.,Medium,KAM-A,13
+TK000014,D006,Retention,2026-04-02,Completed,Priority follow-up: restore monthly volume; address competitor/rebate concerns.,Medium,KAM-D,7
+TK000015,D006,Retention,2026-03-03,Completed,Priority follow-up: restore monthly volume; address competitor/rebate concerns.,Medium,KAM-A,11
+TK000016,D007,Lunch/Dinner,2026-03-26,Open,Standard follow-up task.,Medium,KAM-B,14
+TK000017,D007,Retention,2026-03-23,In Progress,Standard follow-up task.,Medium,KAM-A,11
+TK000018,D007,Sales Push,2026-03-13,Open,Standard follow-up task.,Low,KAM-A,8
+TK000019,D008,Site Visit,2026-03-18,Open,Standard follow-up task.,High,KAM-C,13
+TK000020,D008,Lunch/Dinner,2026-04-14,Open,Standard follow-up task.,High,KAM-C,17
+TK000021,D009,Sales Push,2026-03-08,Completed,Standard follow-up task.,Low,KAM-C,20
+TK000022,D010,Retention,2026-04-11,In Progress,Standard follow-up task.,Low,KAM-A,9
+TK000023,D010,Cross-sell,2026-04-05,In Progress,Introduce wire mesh bundle offer based on purchase history.,High,KAM-C,14
+TK000024,D011,Birthday,2026-03-18,In Progress,Send birthday wish + voucher; propose lunch meeting.,Medium,KAM-B,4
+TK000025,D011,Birthday,2026-03-09,Open,Send birthday wish + voucher; propose lunch meeting.,Medium,KAM-B,18
+TK000026,D012,Sales Push,2026-04-06,Open,Standard follow-up task.,Low,KAM-A,20
+TK000027,D012,Lunch/Dinner,2026-03-10,Open,Standard follow-up task.,Medium,KAM-D,15
+TK000028,D012,Site Visit,2026-03-02,Open,Standard follow-up task.,Medium,KAM-A,18
+TK000029,D013,Retention,2026-03-28,Completed,Priority follow-up: restore monthly volume; address competitor/rebate concerns.,Medium,KAM-B,19
+TK000030,D013,Sales Push,2026-03-10,Open,Standard follow-up task.,Low,KAM-B,16
+TK000031,D013,Cross-sell,2026-03-18,In Progress,Introduce wire mesh bundle offer based on purchase history.,High,KAM-A,17
+TK000032,D014,Lunch/Dinner,2026-03-19,Open,Standard follow-up task.,Medium,KAM-B,12
+TK000033,D014,Sales Push,2026-04-04,Open,Standard follow-up task.,Low,KAM-C,4
+TK000034,D014,Site Visit,2026-04-08,Open,Standard follow-up task.,Medium,KAM-A,20
+TK000035,D015,Lunch/Dinner,2026-04-07,Open,Standard follow-up task.,Low,KAM-A,20
+TK000036,D016,Lunch/Dinner,2026-04-02,In Progress,Standard follow-up task.,Medium,KAM-C,13
+TK000037,D016,Cross-sell,2026-04-15,Open,Introduce wire mesh bundle offer based on purchase history.,High,KAM-D,17
+TK000038,D017,Retention,2026-03-13,In Progress,Standard follow-up task.,Low,KAM-D,20
+TK000039,D017,Sales Push,2026-04-10,Completed,Standard follow-up task.,Medium,KAM-C,15
+TK000040,D017,Site Visit,2026-03-19,In Progress,Standard follow-up task.,High,KAM-C,14
+TK000041,D018,Site Visit,2026-03-17,Completed,Priority follow-up: restore monthly volume; address competitor/rebate concerns.,Medium,KAM-B,14
+TK000042,D018,Lunch/Dinner,2026-03-10,Open,Priority follow-up: restore monthly volume; address competitor/rebate concerns.,Medium,KAM-B,8
+TK000043,D019,Retention,2026-03-19,Open,Standard follow-up task.,Medium,KAM-B,18
+TK000044,D019,Lunch/Dinner,2026-04-12,Open,Standard follow-up task.,High,KAM-D,14
+TK000045,D020,Site Visit,2026-03-26,Open,Standard follow-up task.,Low,KAM-B,20
+TK000046,D021,Retention,2026-03-21,Open,Standard follow-up task.,High,KAM-C,11
+TK000047,D022,Retention,2026-04-02,Completed,Standard follow-up task.,Medium,KAM-C,12
+TK000048,D022,Cross-sell,2026-03-30,In Progress,Introduce wire mesh bundle offer based on purchase history.,High,KAM-A,3
+TK000049,D022,Retention,2026-04-03,Open,Standard follow-up task.,Medium,KAM-A,8
+TK000050,D023,Site Visit,2026-03-27,Completed,Standard follow-up task.,Medium,KAM-C,3
+TK000051,D024,Site Visit,2026-03-02,Open,Standard follow-up task.,Medium,KAM-D,12
+TK000052,D024,Cross-sell,2026-03-16,Open,Introduce wire mesh bundle offer based on purchase history.,Medium,KAM-C,16
+TK000053,D025,Sales Push,2026-03-02,Open,Standard follow-up task.,Medium,KAM-D,12
+TK000054,D025,Retention,2026-03-24,Completed,Standard follow-up task.,Medium,KAM-C,13
+TK000055,D025,Retention,2026-03-03,Open,Standard follow-up task.,High,KAM-B,6
+TK000056,D026,Site Visit,2026-03-10,In Progress,Standard follow-up task.,Medium,KAM-A,3
+TK000057,D026,Birthday,2026-03-12,In Progress,Send birthday wish + voucher; propose lunch meeting.,Medium,KAM-A,9
+TK000058,D027,Retention,2026-04-12,Open,Standard follow-up task.,Medium,KAM-A,19
+TK000059,D028,Birthday,2026-04-10,In Progress,Send birthday wish + voucher; propose lunch meeting.,Medium,KAM-B,14
+TK000060,D029,Retention,2026-03-31,Open,Standard follow-up task.,Low,KAM-D,14
+TK000061,D029,Site Visit,2026-03-19,Open,Standard follow-up task.,Medium,KAM-D,6
+TK000062,D030,Cross-sell,2026-03-05,Completed,Introduce wire mesh bundle offer based on purchase history.,Low,KAM-D,3
+TK000063,D031,Cross-sell,2026-04-08,In Progress,Introduce wire mesh bundle offer based on purchase history.,Low,KAM-A,17
+TK000064,D031,Sales Push,2026-03-08,Open,Standard follow-up task.,Low,KAM-B,11
+TK000065,D031,Site Visit,2026-03-12,In Progress,Standard follow-up task.,Medium,KAM-D,4
+TK000066,D032,Cross-sell,2026-04-06,Open,Introduce wire mesh bundle offer based on purchase history.,Medium,KAM-B,5
+TK000067,D033,Lunch/Dinner,2026-04-10,In Progress,Standard follow-up task.,High,KAM-B,9
+TK000068,D034,Retention,2026-04-11,Open,Priority follow-up: restore monthly volume; address competitor/rebate concerns.,Low,KAM-C,7
+TK000069,D034,Sales Push,2026-03-19,Completed,Standard follow-up task.,Medium,KAM-D,20
+TK000070,D035,Cross-sell,2026-04-08,Completed,Introduce wire mesh bundle offer based on purchase history.,Medium,KAM-D,4
+TK000071,D036,Site Visit,2026-03-26,Completed,Priority follow-up: restore monthly volume; address competitor/rebate concerns.,Low,KAM-B,9
+TK000072,D036,Retention,2026-03-15,Open,Priority follow-up: restore monthly volume; address competitor/rebate concerns.,Medium,KAM-A,13
+TK000073,D037,Lunch/Dinner,2026-03-07,In Progress,Standard follow-up task.,High,KAM-B,17
+TK000074,D037,Retention,2026-03-11,In Progress,Standard follow-up task.,Medium,KAM-B,13
+TK000075,D038,Cross-sell,2026-03-18,Open,Introduce wire mesh bundle offer based on purchase history.,Medium,KAM-C,7
+TK000076,D039,Birthday,2026-03-28,Open,Send birthday wish + voucher; propose lunch meeting.,Medium,KAM-C,13
+TK000077,D039,Sales Push,2026-04-05,Open,Standard follow-up task.,High,KAM-B,16
+TK000078,D040,Site Visit,2026-03-14,Completed,Standard follow-up task.,Medium,KAM-B,11
+TK000079,D041,Birthday,2026-03-29,Completed,Send birthday wish + voucher; propose lunch meeting.,High,KAM-A,7
+TK000080,D041,Birthday,2026-03-15,Completed,Send birthday wish + voucher; propose lunch meeting.,Low,KAM-A,11
+TK000081,D041,Retention,2026-03-02,Completed,Standard follow-up task.,Medium,KAM-C,13
+TK000082,D042,Cross-sell,2026-04-15,Open,Introduce wire mesh bundle offer based on purchase history.,Low,KAM-D,20
+TK000083,D042,Retention,2026-03-05,Open,Standard follow-up task.,Medium,KAM-C,16
+TK000084,D043,Site Visit,2026-04-09,Open,Standard follow-up task.,Medium,KAM-C,14
+TK000085,D044,Cross-sell,2026-03-28,Open,Introduce wire mesh bundle offer based on purchase history.,Low,KAM-B,9
+TK000086,D044,Sales Push,2026-03-06,In Progress,Standard follow-up task.,Medium,KAM-C,11
+TK000087,D045,Sales Push,2026-03-28,Open,Standard follow-up task.,Low,KAM-A,3

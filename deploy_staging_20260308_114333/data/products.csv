@@ -1,0 +1,13 @@
+sku,category,unit_price,product_name,weight_kg
+CEM-OPC-50,Cement,19.9,OPC 50kg bag,50.0
+CEM-PPC-50,Cement,18.9,PPC 50kg bag,50.0
+STL-REBAR-10,Steel,24.5,Rebar 10mm,6.0
+STL-REBAR-12,Steel,28.0,Rebar 12mm,7.5
+WIR-MESH-A142,WireMesh,36.0,A142 Mesh,8.0
+WIR-MESH-A252,WireMesh,52.0,A252 Mesh,12.0
+SAN-PIPE-PVC4,Sanitary,14.8,PVC Pipe 4m,3.2
+SAN-ELBOW-90,Sanitary,3.2,PVC Elbow 90°,0.4
+TIL-ADH-20,Tiles,22.5,Tile Adhesive 20kg,20.0
+TIL-GROUT-5,Tiles,9.9,Tile Grout 5kg,5.0
+PAI-PRIMER-5,Paint,29.9,Primer 5L,5.0
+PAI-EMULS-18,Paint,79.9,Emulsion 18L,18.0

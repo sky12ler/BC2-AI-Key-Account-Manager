@@ -1,0 +1,7 @@
+bu,client_name,mock_dealer_id,scenario_note
+SAG,TT/GWS,D001,At-risk (declining spend in last 60 days)
+SAG,TW,D020,Growth (increasing spend in last 60 days)
+SAG,TS,D002,Normal (stable)
+SAG,SLG,D030,Growth (increasing spend in last 60 days)
+SAG,ZDR,D006,At-risk (declining spend in last 60 days)
+SAG,PKT,D003,Normal (stable)

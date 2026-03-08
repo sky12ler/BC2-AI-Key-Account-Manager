@@ -1,0 +1,49 @@
+dealer_id,dealer_name,contact_name,phone,region,city,join_date,birthday,credit_limit
+D001,Bintang Construction Supply,Siti Hassan,0118196001,Northern,Ipoh,2023-10-09,1996-12-20,30000
+D002,Prima Hardware,Nur Ismail,0137940265,East Malaysia,Miri,2023-01-28,1992-11-02,50000
+D003,Teguh Timber & Steel,Jason Lee,0165940781,Central,Shah Alam,2023-04-15,1983-04-28,80000
+D004,Kencana Materials,Hafiz Wong,0110341316,East Malaysia,Kuching,2024-10-05,2007-06-12,50000
+D005,Cahaya Utama Hardware,Siti Ravi,0119283276,Southern,Johor Bahru,2024-01-15,2006-11-15,50000
+D006,Orchid Hardware,Siti Ali,0166413953,Central,Petaling Jaya,2023-11-29,1980-01-07,80000
+D007,TopMix Concrete Mart,Siti Rahman,0194969653,East Coast,Kuantan,2023-09-29,1987-07-12,30000
+D008,Delta Construction Trading,Tan Hassan,0179166978,East Coast,KuaBintang Construction Supplyntan,2023-02-18,1984-11-01,50000
+D009,Orchid Hardware,Aisyah Lee,0146270482,Northern,Ipoh,2023-04-28,1998-12-09,120000
+D010,Bintang Construction Supply,Tan Chong,0128809570,Southern,Seremban,2024-06-03,1992-11-04,20000
+D011,Rimba Builders Supply,Hafiz Lee,0117182278,Southern,Johor Bahru,2023-03-01,1996-08-10,30000
+D012,Wira Cement & Tools,Nur Wong,0146578713,East Malaysia,Miri,2024-03-09,1994-01-01,30000
+D013,Kencana Materials,Hafiz Wong,0101031051,Southern,Johor Bahru,2024-08-25,1995-08-24,120000
+D014,Prima Hardware,Nur Hassan,0183763116,Southern,Seremban,2024-05-12,1994-03-22,50000
+D015,Satria Steel & Cement,Ahmad Ismail,0161333872,East Coast,Kuala Terengganu,2023-02-25,1983-10-30,80000
+D016,Horizon Builders Mart,Wei Rahman,0110801326,Southern,Melaka,2023-09-13,1981-10-06,80000
+D017,AlphaBuild Supplies,Jason Ali,0174746872,Central,Shah Alam,2023-03-02,1989-10-08,30000
+D018,Gemilang Supplies,Aisyah Ali,0109788208,Central,Kuala Lumpur,2024-08-16,1980-06-20,20000
+D019,Horizon Builders Mart,Jason Lee,0139909169,Northern,Ipoh,2023-03-11,1996-02-07,120000
+D020,Delta Construction Trading,Siti Ravi,0172475107,Southern,Melaka,2023-07-29,2003-03-10,120000
+D021,EverStrong Materials,Nur Ravi,0125135427,Northern,Penang,2024-07-04,1994-02-14,120000
+D022,Gemilang Supplies,Nur Ravi,0112411824,East Malaysia,Miri,2024-06-25,1975-09-14,50000
+D023,LionCity Builders Supply,Kumar Rahman,0184016400,Central,Petaling Jaya,2023-12-18,1993-04-07,50000
+D024,Teguh Timber & Steel,Nur Ali,0111280598,Southern,Johor Bahru,2024-03-28,2013-05-15,30000
+D025,Satria Steel & Cement,Ahmad Chong,0133158692,Central,Kuala Lumpur,2023-11-12,2007-09-18,30000
+D026,Horizon Builders Mart,Aisyah Ismail,0134216073,Central,Shah Alam,2023-01-26,1991-02-03,30000
+D027,Cahaya Utama Hardware,Ahmad Wong,0175414586,Southern,Melaka,2023-08-22,1994-12-31,120000
+D028,Maju Jaya Enterprise,Hafiz Ravi,0101965569,Northern,Penang,2023-09-25,1991-01-08,120000
+D029,Bintang Construction Supply,Ahmad Ismail,0108835615,East Coast,Kota Bharu,2023-07-14,1997-11-07,120000
+D030,Maju Jaya Enterprise,Kumar Ismail,0166482366,Northern,Ipoh,2023-11-04,2020-06-30,30000
+D031,LionCity Builders Supply,Kumar Ravi,0136995777,East Malaysia,Kuching,2024-02-20,1975-01-14,30000
+D032,Delta Construction Trading,Kumar Rahman,0161343320,East Coast,Kota Bharu,2023-06-23,1982-08-10,20000
+D033,Prima Hardware,Jason Teh,0136763201,East Coast,Kota Bharu,2023-03-16,2015-11-10,80000
+D034,Prima Hardware,Ahmad Rahman,0131727889,Central,Petaling Jaya,2024-06-14,2016-09-04,50000
+D035,Cahaya Utama Hardware,Nur Ng,0127743487,East Malaysia,Miri,2024-05-31,2013-04-14,30000
+D036,Wira Cement & Tools,Kumar Chong,0168122362,East Coast,Kuantan,2023-10-20,1996-01-14,30000
+D037,Kencana Materials,Jason Ali,0136690967,East Coast,Kuala Terengganu,2023-12-05,2016-10-19,20000
+D038,Rimba Builders Supply,Wei Wong,0146706562,Southern,Melaka,2024-03-05,1994-10-14,80000
+D039,Teguh Timber & Steel,Hafiz Teh,0101627204,East Malaysia,Miri,2023-01-28,2010-05-08,80000
+D040,Maju Jaya Enterprise,Jason Ravi,0174170805,Central,Shah Alam,2023-12-01,2005-04-12,30000
+D041,Kencana Materials,Ahmad Teh,0123271937,Northern,Penang,2023-09-11,1992-11-19,50000
+D042,Rimba Builders Supply,Tan Ravi,0119049663,Central,Petaling Jaya,2024-09-13,1985-04-11,20000
+D043,EverStrong Materials,Hafiz Ali,0168651850,Central,Kuala Lumpur,2023-11-05,1985-11-10,80000
+D044,AlphaBuild Supplies,Tan Ismail,0128498776,Northern,Alor Setar,2024-01-06,2016-03-30,120000
+D045,Wira Cement & Tools,Wei Wong,0189965075,Southern,Johor Bahru,2023-03-30,2000-01-09,30000
+D005_DUP,Cahaya Utama H/W,Siti Ravi,0119283273,Southern,Johor Bahru,2024-01-15,2006-11-15,50000
+D012_DUP,Wira Cement & Tools,Nur Wong,0146578714,East Malaysia,Miri,2024-03-09,1994-01-01,30000
+D031_DUP,LionCity Builders Supply,Kumar Ravi,0136995774,East Malaysia,Kuching,2024-02-20,1975-01-14,30000

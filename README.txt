@@ -1,0 +1,1 @@
+BC2 mock dataset. Upload dealers.csv + transactions.csv first; engagements.csv/tasks add Copilot context.

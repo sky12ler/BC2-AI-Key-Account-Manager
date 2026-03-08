@@ -1,0 +1,697 @@
+engagement_id,dealer_id,engagement_date,channel,note_type,note_text,outcome,response_time_hours,sentiment_score,campaign_name,promo_redeemed
+E000001,D001,2024-07-06,On-site Visit,Stock Check,Shared new price list and rebate program; dealer showed interest.,Positive,53,0.593,VIP Nurture,0
+E000002,D001,2024-09-17,On-site Visit,Promotion,Confirmed delivery schedule and updated contact details.,Neutral,66,-0.059,Project Push,0
+E000003,D001,2024-08-27,WhatsApp,Relationship,Confirmed delivery schedule and updated contact details.,Positive,4,0.591,Monthly Promo,0
+E000004,D001,2025-06-14,WhatsApp,Complaint,Confirmed delivery schedule and updated contact details.,Needs follow-up,62,-0.491,Loyalty Follow-up,0
+E000005,D001,2025-01-22,WhatsApp,Relationship,Confirmed delivery schedule and updated contact details.,Neutral,62,-0.076,Project Push,1
+E000006,D001,2025-05-17,Email,Stock Check,Routine check-in completed; no urgent issues.,Neutral,1,0.05,Monthly Promo,0
+E000007,D001,2024-06-06,On-site Visit,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,20,-0.334,Project Push,0
+E000008,D001,2025-11-08,Teams,Relationship,Routine check-in completed; no urgent issues.,Needs follow-up,21,-0.475,Project Push,0
+E000009,D001,2024-04-03,Email,Relationship,Shared new price list and rebate program; dealer showed interest.,Positive,61,0.786,Monthly Promo,0
+E000010,D001,2024-07-09,WhatsApp,Payment,Confirmed delivery schedule and updated contact details.,Neutral,46,-0.17,Loyalty Follow-up,0
+E000011,D001,2025-05-29,Phone,Promotion,Routine check-in completed; no urgent issues.,Needs follow-up,38,-0.38,Project Push,1
+E000012,D001,2024-10-07,Email,Promotion,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,26,-0.359,VIP Nurture,0
+E000013,D001,2025-06-07,Teams,Payment,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,49,-0.492,Project Push,0
+E000014,D001,2025-12-25,On-site Visit,Relationship,Stockouts experienced last week; asked for faster delivery schedule.,Neutral,65,-0.192,Project Push,1
+E000015,D001,2025-11-02,WhatsApp,Promotion,Confirmed delivery schedule and updated contact details.,Neutral,33,0.053,Project Push,0
+E000016,D001,2025-11-24,On-site Visit,Stock Check,Competitor offered better rebate; dealer considering switching.,Positive,4,0.889,Loyalty Follow-up,0
+E000017,D002,2024-08-06,Teams,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,55,0.747,Project Push,1
+E000018,D002,2024-05-30,On-site Visit,Complaint,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,38,-0.421,Monthly Promo,0
+E000019,D002,2025-04-26,On-site Visit,Follow-up,Routine check-in completed; no urgent issues.,Positive,29,0.716,Loyalty Follow-up,0
+E000020,D002,2025-07-30,Email,Stock Check,Routine check-in completed; no urgent issues.,Needs follow-up,54,-0.518,Monthly Promo,0
+E000021,D002,2024-06-03,Teams,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,46,-0.226,Monthly Promo,0
+E000022,D002,2025-05-10,Email,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Positive,28,0.719,Project Push,1
+E000023,D002,2025-05-26,WhatsApp,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,37,-0.519,Project Push,1
+E000024,D002,2024-12-23,On-site Visit,Relationship,Confirmed delivery schedule and updated contact details.,Positive,58,0.842,Project Push,0
+E000025,D002,2025-04-24,WhatsApp,Follow-up,Shared new price list and rebate program; dealer showed interest.,Positive,15,0.815,Loyalty Follow-up,0
+E000026,D003,2026-02-01,Phone,Promotion,Confirmed delivery schedule and updated contact details.,Needs follow-up,23,-0.411,Loyalty Follow-up,1
+E000027,D003,2025-11-16,Phone,Follow-up,Confirmed delivery schedule and updated contact details.,Neutral,58,-0.093,VIP Nurture,1
+E000028,D003,2025-04-21,On-site Visit,Stock Check,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,33,-0.478,Monthly Promo,1
+E000029,D003,2025-12-20,Email,Payment,Shared new price list and rebate program; dealer showed interest.,Neutral,69,-0.002,VIP Nurture,0
+E000030,D003,2024-05-22,Email,Promotion,Confirmed delivery schedule and updated contact details.,Positive,11,0.528,Loyalty Follow-up,0
+E000031,D003,2024-04-15,On-site Visit,Payment,Confirmed delivery schedule and updated contact details.,Neutral,48,0.2,VIP Nurture,0
+E000032,D003,2025-08-15,On-site Visit,Relationship,Shared new price list and rebate program; dealer showed interest.,Positive,23,0.798,Project Push,1
+E000033,D003,2025-11-06,On-site Visit,Promotion,Shared new price list and rebate program; dealer showed interest.,Positive,36,0.767,Project Push,1
+E000034,D003,2024-10-14,Email,Complaint,Routine check-in completed; no urgent issues.,Positive,49,0.612,Loyalty Follow-up,1
+E000035,D003,2025-04-14,Email,Payment,Confirmed delivery schedule and updated contact details.,Positive,58,0.623,VIP Nurture,0
+E000036,D003,2026-01-09,Email,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,43,-0.438,VIP Nurture,0
+E000037,D003,2025-01-22,WhatsApp,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,50,-0.297,Loyalty Follow-up,1
+E000038,D003,2025-03-09,Phone,Follow-up,Confirmed delivery schedule and updated contact details.,Positive,5,0.638,Loyalty Follow-up,0
+E000039,D003,2026-02-21,Phone,Complaint,Shared new price list and rebate program; dealer showed interest.,Positive,56,0.763,Loyalty Follow-up,0
+E000040,D003,2024-09-27,On-site Visit,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Neutral,70,-0.342,VIP Nurture,0
+E000041,D003,2025-06-13,Email,Promotion,Shared new price list and rebate program; dealer showed interest.,Neutral,34,0.094,Loyalty Follow-up,0
+E000042,D003,2024-08-16,Teams,Follow-up,Confirmed delivery schedule and updated contact details.,Neutral,7,-0.044,VIP Nurture,0
+E000043,D004,2024-07-16,Phone,Promotion,Routine check-in completed; no urgent issues.,Needs follow-up,33,-0.318,Loyalty Follow-up,0
+E000044,D004,2024-07-12,On-site Visit,Relationship,Routine check-in completed; no urgent issues.,Neutral,21,-0.034,Monthly Promo,0
+E000045,D004,2025-09-29,WhatsApp,Follow-up,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,24,-0.324,Loyalty Follow-up,0
+E000046,D004,2024-04-16,Email,Relationship,Routine check-in completed; no urgent issues.,Needs follow-up,2,-0.358,Project Push,1
+E000047,D004,2025-05-11,Email,Relationship,Shared new price list and rebate program; dealer showed interest.,Positive,49,0.744,Loyalty Follow-up,0
+E000048,D004,2024-10-18,Phone,Relationship,Routine check-in completed; no urgent issues.,Needs follow-up,48,-0.418,Loyalty Follow-up,1
+E000049,D004,2025-04-02,WhatsApp,Promotion,Shared new price list and rebate program; dealer showed interest.,Neutral,41,0.037,Loyalty Follow-up,1
+E000050,D004,2024-08-17,On-site Visit,Complaint,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,29,-0.346,Project Push,0
+E000051,D005,2025-06-10,Phone,Stock Check,Routine check-in completed; no urgent issues.,Positive,37,0.8,Loyalty Follow-up,0
+E000052,D005,2024-09-16,Phone,Relationship,Routine check-in completed; no urgent issues.,Neutral,33,0.209,VIP Nurture,1
+E000053,D005,2024-11-21,On-site Visit,Complaint,Shared new price list and rebate program; dealer showed interest.,Neutral,44,0.107,Project Push,0
+E000054,D005,2025-03-21,Teams,Follow-up,Shared new price list and rebate program; dealer showed interest.,Neutral,25,-0.019,Loyalty Follow-up,0
+E000055,D005,2025-10-20,Phone,Promotion,Confirmed delivery schedule and updated contact details.,Neutral,12,-0.144,Project Push,0
+E000056,D005,2025-09-09,On-site Visit,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,68,0.814,VIP Nurture,0
+E000057,D005,2026-02-17,Teams,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Neutral,36,0.011,VIP Nurture,0
+E000058,D005,2025-04-06,WhatsApp,Follow-up,Confirmed delivery schedule and updated contact details.,Needs follow-up,53,-0.297,VIP Nurture,0
+E000059,D005,2025-06-14,On-site Visit,Stock Check,Confirmed delivery schedule and updated contact details.,Neutral,19,0.005,Monthly Promo,0
+E000060,D005,2025-01-18,On-site Visit,Stock Check,Shared new price list and rebate program; dealer showed interest.,Positive,71,0.725,VIP Nurture,0
+E000061,D005,2024-10-19,WhatsApp,Complaint,Routine check-in completed; no urgent issues.,Positive,62,0.686,VIP Nurture,0
+E000062,D005,2024-09-05,On-site Visit,Relationship,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,34,-0.22,VIP Nurture,0
+E000063,D005,2025-08-17,Email,Payment,Routine check-in completed; no urgent issues.,Neutral,41,0.022,Monthly Promo,0
+E000064,D005,2024-10-29,On-site Visit,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,53,-0.676,Project Push,0
+E000065,D005,2026-02-24,Email,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,27,0.735,VIP Nurture,0
+E000066,D005,2024-10-14,Phone,Follow-up,Shared new price list and rebate program; dealer showed interest.,Neutral,63,-0.088,VIP Nurture,0
+E000067,D005,2025-03-29,Teams,Follow-up,Routine check-in completed; no urgent issues.,Positive,69,0.649,Monthly Promo,0
+E000068,D005,2025-12-13,Phone,Follow-up,Shared new price list and rebate program; dealer showed interest.,Neutral,17,0.176,Loyalty Follow-up,0
+E000069,D005,2025-03-03,WhatsApp,Payment,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,37,-0.374,Monthly Promo,0
+E000070,D005,2024-11-22,Teams,Relationship,Confirmed delivery schedule and updated contact details.,Positive,1,0.927,Project Push,0
+E000071,D006,2025-12-31,On-site Visit,Complaint,Payment terms issue raised; requested extension to 60 days.,Neutral,65,0.172,Project Push,0
+E000072,D006,2024-04-13,WhatsApp,Relationship,Routine check-in completed; no urgent issues.,Positive,45,0.704,Monthly Promo,1
+E000073,D006,2025-05-11,Email,Relationship,Shared new price list and rebate program; dealer showed interest.,Neutral,62,-0.161,VIP Nurture,0
+E000074,D006,2025-09-09,Email,Promotion,Routine check-in completed; no urgent issues.,Positive,52,0.955,VIP Nurture,0
+E000075,D006,2025-01-11,On-site Visit,Stock Check,Confirmed delivery schedule and updated contact details.,Neutral,37,-0.142,Monthly Promo,0
+E000076,D006,2024-12-24,Email,Follow-up,Confirmed delivery schedule and updated contact details.,Needs follow-up,18,-0.292,Loyalty Follow-up,0
+E000077,D006,2024-11-02,WhatsApp,Payment,Confirmed delivery schedule and updated contact details.,Needs follow-up,33,-0.614,Loyalty Follow-up,0
+E000078,D006,2025-12-26,Email,Stock Check,Payment terms issue raised; requested extension to 60 days.,Needs follow-up,10,-0.643,Project Push,1
+E000079,D006,2024-07-19,On-site Visit,Complaint,Routine check-in completed; no urgent issues.,Needs follow-up,14,-0.598,VIP Nurture,1
+E000080,D006,2025-12-02,Phone,Relationship,Dealer mentioned project delays; demand may drop for next 1-2 months.,Neutral,70,0.092,VIP Nurture,1
+E000081,D006,2025-08-28,Teams,Stock Check,Confirmed delivery schedule and updated contact details.,Neutral,56,0.005,Project Push,0
+E000082,D006,2025-12-29,Teams,Relationship,Stockouts experienced last week; asked for faster delivery schedule.,Needs follow-up,66,-0.28,Monthly Promo,0
+E000083,D007,2024-09-06,On-site Visit,Promotion,Routine check-in completed; no urgent issues.,Neutral,13,-0.01,Loyalty Follow-up,0
+E000084,D007,2025-11-14,Email,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,29,0.18,Loyalty Follow-up,0
+E000085,D007,2025-07-05,On-site Visit,Payment,Discussed monthly promotion and upcoming stock replenishment.,Positive,29,0.955,Project Push,0
+E000086,D007,2024-05-08,Teams,Relationship,Routine check-in completed; no urgent issues.,Needs follow-up,37,-0.5,Loyalty Follow-up,0
+E000087,D007,2025-04-26,Phone,Promotion,Confirmed delivery schedule and updated contact details.,Positive,39,0.849,Monthly Promo,0
+E000088,D007,2024-10-26,Teams,Payment,Discussed monthly promotion and upcoming stock replenishment.,Positive,67,0.724,Monthly Promo,0
+E000089,D007,2025-09-16,Phone,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Positive,61,0.816,Project Push,0
+E000090,D007,2024-09-02,Teams,Payment,Routine check-in completed; no urgent issues.,Positive,2,0.653,VIP Nurture,0
+E000091,D007,2025-05-07,Teams,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,24,0.617,Project Push,0
+E000092,D007,2025-09-12,Teams,Relationship,Routine check-in completed; no urgent issues.,Positive,4,0.608,Monthly Promo,1
+E000093,D007,2024-09-19,WhatsApp,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Positive,37,0.757,VIP Nurture,0
+E000094,D007,2024-04-16,Phone,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,66,0.479,VIP Nurture,0
+E000095,D007,2024-04-17,Teams,Payment,Routine check-in completed; no urgent issues.,Neutral,20,-0.105,VIP Nurture,0
+E000096,D007,2025-06-19,WhatsApp,Follow-up,Shared new price list and rebate program; dealer showed interest.,Positive,43,0.851,Monthly Promo,0
+E000097,D007,2025-09-03,Email,Follow-up,Shared new price list and rebate program; dealer showed interest.,Positive,34,0.876,VIP Nurture,0
+E000098,D007,2025-10-13,On-site Visit,Complaint,Routine check-in completed; no urgent issues.,Neutral,14,0.003,VIP Nurture,0
+E000099,D007,2025-04-28,On-site Visit,Follow-up,Routine check-in completed; no urgent issues.,Needs follow-up,31,-0.481,VIP Nurture,1
+E000100,D007,2024-11-27,On-site Visit,Stock Check,Confirmed delivery schedule and updated contact details.,Positive,45,0.748,Monthly Promo,0
+E000101,D007,2026-01-17,Teams,Relationship,Routine check-in completed; no urgent issues.,Positive,28,0.896,VIP Nurture,0
+E000102,D007,2025-08-08,Email,Relationship,Confirmed delivery schedule and updated contact details.,Needs follow-up,57,-0.712,Monthly Promo,1
+E000103,D008,2024-10-17,On-site Visit,Payment,Confirmed delivery schedule and updated contact details.,Needs follow-up,18,-0.408,Monthly Promo,0
+E000104,D008,2025-02-18,WhatsApp,Follow-up,Routine check-in completed; no urgent issues.,Positive,12,0.859,VIP Nurture,0
+E000105,D008,2024-04-18,Email,Complaint,Shared new price list and rebate program; dealer showed interest.,Positive,43,0.736,Loyalty Follow-up,0
+E000106,D008,2025-04-14,On-site Visit,Stock Check,Confirmed delivery schedule and updated contact details.,Needs follow-up,47,-0.481,Monthly Promo,0
+E000107,D008,2025-04-24,WhatsApp,Promotion,Shared new price list and rebate program; dealer showed interest.,Positive,33,0.784,Monthly Promo,1
+E000108,D008,2024-05-18,Email,Stock Check,Shared new price list and rebate program; dealer showed interest.,Neutral,56,-0.158,VIP Nurture,0
+E000109,D008,2025-06-07,WhatsApp,Follow-up,Confirmed delivery schedule and updated contact details.,Positive,23,0.9,Loyalty Follow-up,0
+E000110,D008,2026-01-23,On-site Visit,Promotion,Shared new price list and rebate program; dealer showed interest.,Positive,35,0.782,Loyalty Follow-up,0
+E000111,D008,2024-07-02,On-site Visit,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,66,-0.091,Loyalty Follow-up,0
+E000112,D008,2025-10-07,WhatsApp,Payment,Confirmed delivery schedule and updated contact details.,Needs follow-up,5,-0.481,Project Push,0
+E000113,D009,2025-11-27,Teams,Payment,Confirmed delivery schedule and updated contact details.,Positive,1,0.681,Monthly Promo,1
+E000114,D009,2025-09-18,On-site Visit,Relationship,Routine check-in completed; no urgent issues.,Positive,32,0.783,Monthly Promo,0
+E000115,D009,2025-06-15,Teams,Complaint,Shared new price list and rebate program; dealer showed interest.,Neutral,48,0.012,Project Push,0
+E000116,D009,2025-10-20,Email,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,41,-0.395,Loyalty Follow-up,0
+E000117,D009,2025-11-03,Phone,Payment,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,10,-0.52,Loyalty Follow-up,1
+E000118,D009,2025-07-15,Teams,Complaint,Routine check-in completed; no urgent issues.,Needs follow-up,32,-0.326,Monthly Promo,0
+E000119,D009,2025-06-18,Email,Relationship,Routine check-in completed; no urgent issues.,Needs follow-up,50,-0.425,Loyalty Follow-up,0
+E000120,D009,2026-02-06,Teams,Follow-up,Shared new price list and rebate program; dealer showed interest.,Neutral,59,0.006,VIP Nurture,0
+E000121,D009,2024-05-02,Teams,Payment,Confirmed delivery schedule and updated contact details.,Positive,5,0.786,Loyalty Follow-up,0
+E000122,D009,2025-04-07,WhatsApp,Relationship,Shared new price list and rebate program; dealer showed interest.,Neutral,47,0.121,Monthly Promo,1
+E000123,D009,2025-04-22,Teams,Complaint,Routine check-in completed; no urgent issues.,Positive,2,0.646,Project Push,1
+E000124,D009,2024-04-23,Phone,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,8,-0.528,Monthly Promo,0
+E000125,D009,2025-04-03,Teams,Relationship,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,56,-0.393,Monthly Promo,0
+E000126,D009,2024-10-09,WhatsApp,Promotion,Shared new price list and rebate program; dealer showed interest.,Positive,47,0.669,Project Push,1
+E000127,D009,2025-10-19,Teams,Promotion,Routine check-in completed; no urgent issues.,Positive,67,0.536,Monthly Promo,0
+E000128,D009,2024-06-14,On-site Visit,Promotion,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,37,-0.394,Monthly Promo,0
+E000129,D009,2025-02-16,Email,Payment,Routine check-in completed; no urgent issues.,Neutral,23,-0.148,VIP Nurture,0
+E000130,D009,2025-01-23,Phone,Payment,Routine check-in completed; no urgent issues.,Neutral,3,0.081,VIP Nurture,1
+E000131,D009,2025-04-30,WhatsApp,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,16,-0.426,Project Push,0
+E000132,D009,2026-02-19,On-site Visit,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,54,-0.476,Project Push,1
+E000133,D009,2025-11-28,Phone,Payment,Shared new price list and rebate program; dealer showed interest.,Neutral,40,0.059,Monthly Promo,0
+E000134,D010,2024-09-14,Teams,Payment,Discussed monthly promotion and upcoming stock replenishment.,Neutral,29,0.161,Project Push,0
+E000135,D010,2025-09-07,Email,Follow-up,Routine check-in completed; no urgent issues.,Needs follow-up,18,-0.648,VIP Nurture,0
+E000136,D010,2024-12-27,On-site Visit,Complaint,Confirmed delivery schedule and updated contact details.,Positive,51,0.635,Monthly Promo,0
+E000137,D010,2025-10-19,On-site Visit,Promotion,Confirmed delivery schedule and updated contact details.,Neutral,23,0.056,Project Push,0
+E000138,D010,2024-05-17,Email,Relationship,Confirmed delivery schedule and updated contact details.,Positive,24,0.834,Project Push,0
+E000139,D010,2024-04-03,Phone,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Neutral,64,0.179,Monthly Promo,0
+E000140,D010,2024-04-01,WhatsApp,Follow-up,Routine check-in completed; no urgent issues.,Needs follow-up,23,-0.504,VIP Nurture,1
+E000141,D010,2025-05-14,On-site Visit,Payment,Discussed monthly promotion and upcoming stock replenishment.,Neutral,14,-0.117,Loyalty Follow-up,0
+E000142,D010,2024-05-25,Phone,Complaint,Shared new price list and rebate program; dealer showed interest.,Positive,62,0.815,Monthly Promo,0
+E000143,D010,2025-01-11,Phone,Relationship,Shared new price list and rebate program; dealer showed interest.,Positive,55,0.53,Loyalty Follow-up,0
+E000144,D011,2025-10-26,On-site Visit,Follow-up,Confirmed delivery schedule and updated contact details.,Positive,21,0.616,Monthly Promo,1
+E000145,D011,2024-07-01,Teams,Stock Check,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,39,-0.221,Loyalty Follow-up,1
+E000146,D011,2024-10-05,On-site Visit,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Neutral,65,-0.028,VIP Nurture,0
+E000147,D011,2024-12-03,Phone,Payment,Routine check-in completed; no urgent issues.,Positive,71,0.858,Project Push,0
+E000148,D011,2025-05-04,WhatsApp,Payment,Confirmed delivery schedule and updated contact details.,Positive,37,0.685,Project Push,1
+E000149,D011,2024-05-31,Teams,Stock Check,Confirmed delivery schedule and updated contact details.,Needs follow-up,1,-0.585,Monthly Promo,0
+E000150,D011,2024-05-31,WhatsApp,Relationship,Routine check-in completed; no urgent issues.,Neutral,28,0.104,Monthly Promo,0
+E000151,D011,2024-04-02,Email,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,8,-0.576,Project Push,0
+E000152,D011,2024-06-28,Phone,Payment,Confirmed delivery schedule and updated contact details.,Positive,57,0.827,Project Push,1
+E000153,D011,2024-05-15,Phone,Payment,Confirmed delivery schedule and updated contact details.,Positive,46,0.859,Monthly Promo,0
+E000154,D011,2025-11-05,Phone,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Positive,48,0.716,Monthly Promo,0
+E000155,D011,2025-07-18,Email,Relationship,Routine check-in completed; no urgent issues.,Neutral,61,0.129,Project Push,0
+E000156,D011,2026-02-26,WhatsApp,Payment,Routine check-in completed; no urgent issues.,Neutral,55,0.001,Monthly Promo,0
+E000157,D011,2026-01-30,Teams,Relationship,Routine check-in completed; no urgent issues.,Neutral,11,-0.085,Loyalty Follow-up,0
+E000158,D011,2025-10-28,On-site Visit,Complaint,Confirmed delivery schedule and updated contact details.,Needs follow-up,41,-0.616,Project Push,0
+E000159,D011,2024-08-23,Email,Relationship,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,12,-0.593,Monthly Promo,0
+E000160,D011,2025-11-08,Email,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Positive,14,0.734,VIP Nurture,0
+E000161,D011,2025-12-01,On-site Visit,Payment,Confirmed delivery schedule and updated contact details.,Positive,64,0.774,Monthly Promo,0
+E000162,D011,2025-05-29,Teams,Stock Check,Routine check-in completed; no urgent issues.,Needs follow-up,50,-0.54,Monthly Promo,0
+E000163,D011,2024-08-23,Phone,Promotion,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,6,-0.504,VIP Nurture,0
+E000164,D011,2024-06-24,WhatsApp,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,51,-0.021,Loyalty Follow-up,0
+E000165,D011,2025-03-07,Phone,Promotion,Routine check-in completed; no urgent issues.,Needs follow-up,11,-0.65,Monthly Promo,0
+E000166,D012,2025-12-17,Phone,Stock Check,Shared new price list and rebate program; dealer showed interest.,Positive,10,0.624,VIP Nurture,0
+E000167,D012,2024-06-10,On-site Visit,Complaint,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,52,-0.28,Loyalty Follow-up,0
+E000168,D012,2025-04-04,On-site Visit,Relationship,Shared new price list and rebate program; dealer showed interest.,Positive,22,0.88,Loyalty Follow-up,0
+E000169,D012,2025-03-12,Email,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Positive,36,0.609,Loyalty Follow-up,0
+E000170,D012,2025-05-21,Teams,Payment,Confirmed delivery schedule and updated contact details.,Positive,64,0.932,Loyalty Follow-up,0
+E000171,D012,2025-06-14,Phone,Relationship,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,36,-0.273,Loyalty Follow-up,1
+E000172,D012,2024-11-11,On-site Visit,Relationship,Confirmed delivery schedule and updated contact details.,Needs follow-up,6,-0.523,VIP Nurture,0
+E000173,D012,2024-10-17,Phone,Promotion,Confirmed delivery schedule and updated contact details.,Positive,70,0.772,Project Push,0
+E000174,D012,2025-04-27,Email,Complaint,Confirmed delivery schedule and updated contact details.,Needs follow-up,63,-0.613,Project Push,0
+E000175,D012,2024-05-19,On-site Visit,Follow-up,Confirmed delivery schedule and updated contact details.,Neutral,11,-0.023,Monthly Promo,0
+E000176,D012,2025-06-29,WhatsApp,Payment,Confirmed delivery schedule and updated contact details.,Neutral,59,0.029,Loyalty Follow-up,0
+E000177,D012,2025-07-04,On-site Visit,Follow-up,Confirmed delivery schedule and updated contact details.,Neutral,14,0.054,VIP Nurture,0
+E000178,D012,2025-05-12,Phone,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Positive,19,0.619,Monthly Promo,0
+E000179,D012,2024-04-10,Teams,Promotion,Routine check-in completed; no urgent issues.,Neutral,54,0.026,Monthly Promo,0
+E000180,D012,2024-07-19,Email,Stock Check,Routine check-in completed; no urgent issues.,Needs follow-up,68,-0.41,Loyalty Follow-up,0
+E000181,D012,2025-02-11,Teams,Follow-up,Routine check-in completed; no urgent issues.,Positive,59,0.705,Project Push,1
+E000182,D012,2024-07-12,WhatsApp,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,32,-0.455,Monthly Promo,0
+E000183,D012,2025-05-03,Teams,Stock Check,Routine check-in completed; no urgent issues.,Positive,30,0.801,Loyalty Follow-up,1
+E000184,D013,2025-03-03,Email,Stock Check,Confirmed delivery schedule and updated contact details.,Neutral,1,0.15,Monthly Promo,0
+E000185,D013,2024-05-26,Phone,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,39,0.889,Project Push,0
+E000186,D013,2025-05-21,Phone,Promotion,Confirmed delivery schedule and updated contact details.,Neutral,63,0.188,VIP Nurture,1
+E000187,D013,2024-06-25,WhatsApp,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,48,-0.553,Monthly Promo,1
+E000188,D013,2024-08-17,Email,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,32,-0.501,Monthly Promo,0
+E000189,D013,2025-04-01,WhatsApp,Complaint,Routine check-in completed; no urgent issues.,Neutral,52,0.119,Loyalty Follow-up,0
+E000190,D013,2024-05-22,On-site Visit,Follow-up,Routine check-in completed; no urgent issues.,Neutral,63,0.24,Project Push,0
+E000191,D013,2024-11-06,On-site Visit,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,13,-0.546,Monthly Promo,0
+E000192,D013,2025-11-24,Email,Stock Check,Competitor offered better rebate; dealer considering switching.,Needs follow-up,17,-0.25,Loyalty Follow-up,1
+E000193,D013,2025-03-14,Email,Promotion,Routine check-in completed; no urgent issues.,Positive,37,0.635,Loyalty Follow-up,0
+E000194,D014,2025-08-18,Email,Stock Check,Routine check-in completed; no urgent issues.,Positive,35,0.679,Monthly Promo,0
+E000195,D014,2024-08-11,Teams,Relationship,Shared new price list and rebate program; dealer showed interest.,Positive,52,0.893,VIP Nurture,0
+E000196,D014,2025-03-29,WhatsApp,Complaint,Confirmed delivery schedule and updated contact details.,Needs follow-up,68,-0.354,Loyalty Follow-up,0
+E000197,D014,2024-06-07,WhatsApp,Payment,Routine check-in completed; no urgent issues.,Neutral,4,0.021,Loyalty Follow-up,1
+E000198,D014,2026-02-23,On-site Visit,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,61,0.797,Loyalty Follow-up,0
+E000199,D014,2024-10-26,WhatsApp,Promotion,Routine check-in completed; no urgent issues.,Neutral,18,-0.162,Monthly Promo,0
+E000200,D014,2024-08-08,Phone,Payment,Routine check-in completed; no urgent issues.,Positive,67,0.44,Monthly Promo,1
+E000201,D014,2025-09-01,WhatsApp,Follow-up,Confirmed delivery schedule and updated contact details.,Needs follow-up,19,-0.394,VIP Nurture,1
+E000202,D014,2025-02-02,Phone,Stock Check,Routine check-in completed; no urgent issues.,Neutral,30,0.226,Loyalty Follow-up,0
+E000203,D014,2025-12-22,Teams,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Neutral,42,0.078,Monthly Promo,1
+E000204,D014,2024-12-06,Teams,Promotion,Confirmed delivery schedule and updated contact details.,Positive,31,0.505,Loyalty Follow-up,0
+E000205,D014,2024-05-17,Email,Follow-up,Confirmed delivery schedule and updated contact details.,Positive,45,0.825,Monthly Promo,0
+E000206,D014,2024-05-31,Email,Relationship,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,27,-0.448,Project Push,0
+E000207,D014,2024-04-14,Email,Relationship,Routine check-in completed; no urgent issues.,Neutral,15,0.066,Project Push,0
+E000208,D014,2025-10-13,WhatsApp,Relationship,Routine check-in completed; no urgent issues.,Neutral,55,-0.097,Loyalty Follow-up,1
+E000209,D014,2025-06-24,On-site Visit,Follow-up,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,45,-0.326,Loyalty Follow-up,0
+E000210,D014,2024-12-04,Teams,Promotion,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,41,-0.349,Monthly Promo,0
+E000211,D014,2026-02-26,Phone,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,47,0.665,VIP Nurture,1
+E000212,D014,2025-11-05,On-site Visit,Relationship,Confirmed delivery schedule and updated contact details.,Needs follow-up,53,-0.422,Project Push,0
+E000213,D014,2025-04-19,WhatsApp,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,12,-0.046,VIP Nurture,0
+E000214,D014,2025-08-16,Email,Complaint,Shared new price list and rebate program; dealer showed interest.,Neutral,20,-0.271,VIP Nurture,0
+E000215,D015,2024-04-09,Phone,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Neutral,42,-0.348,Project Push,1
+E000216,D015,2024-04-12,Email,Complaint,Routine check-in completed; no urgent issues.,Neutral,32,0.1,Monthly Promo,0
+E000217,D015,2025-02-15,Phone,Payment,Confirmed delivery schedule and updated contact details.,Positive,46,0.694,Loyalty Follow-up,0
+E000218,D015,2025-01-18,Email,Relationship,Routine check-in completed; no urgent issues.,Neutral,56,-0.092,Loyalty Follow-up,0
+E000219,D015,2024-10-06,Phone,Stock Check,Routine check-in completed; no urgent issues.,Needs follow-up,53,-0.302,VIP Nurture,0
+E000220,D015,2024-09-01,Phone,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Neutral,60,0.107,Monthly Promo,1
+E000221,D015,2024-07-07,WhatsApp,Stock Check,Routine check-in completed; no urgent issues.,Positive,50,0.769,Loyalty Follow-up,0
+E000222,D015,2025-11-07,Email,Stock Check,Routine check-in completed; no urgent issues.,Positive,33,0.749,VIP Nurture,0
+E000223,D015,2025-03-31,WhatsApp,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,46,-0.419,VIP Nurture,1
+E000224,D015,2025-10-22,Teams,Promotion,Shared new price list and rebate program; dealer showed interest.,Positive,53,0.84,Project Push,0
+E000225,D015,2024-04-15,WhatsApp,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,65,0.012,Loyalty Follow-up,0
+E000226,D015,2025-05-08,Phone,Complaint,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,30,-0.441,Project Push,0
+E000227,D015,2024-04-07,On-site Visit,Payment,Confirmed delivery schedule and updated contact details.,Neutral,27,0.057,Monthly Promo,0
+E000228,D016,2025-10-29,On-site Visit,Relationship,Shared new price list and rebate program; dealer showed interest.,Positive,28,0.949,Loyalty Follow-up,1
+E000229,D016,2024-06-29,Teams,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,15,-0.491,Project Push,0
+E000230,D016,2025-06-08,Phone,Payment,Confirmed delivery schedule and updated contact details.,Positive,65,0.706,VIP Nurture,0
+E000231,D016,2024-11-23,Email,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,58,0.998,VIP Nurture,0
+E000232,D016,2024-04-09,Email,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Neutral,67,0.138,Loyalty Follow-up,0
+E000233,D016,2025-09-16,WhatsApp,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Neutral,6,0.111,Project Push,0
+E000234,D016,2025-07-19,Teams,Complaint,Routine check-in completed; no urgent issues.,Positive,33,0.728,VIP Nurture,1
+E000235,D016,2025-06-30,WhatsApp,Promotion,Routine check-in completed; no urgent issues.,Positive,28,0.683,Loyalty Follow-up,0
+E000236,D016,2024-11-18,Phone,Complaint,Routine check-in completed; no urgent issues.,Neutral,6,-0.097,VIP Nurture,0
+E000237,D016,2024-09-20,Teams,Stock Check,Routine check-in completed; no urgent issues.,Needs follow-up,58,-0.405,Loyalty Follow-up,1
+E000238,D016,2024-09-23,On-site Visit,Relationship,Routine check-in completed; no urgent issues.,Positive,12,0.726,VIP Nurture,0
+E000239,D016,2025-09-17,WhatsApp,Stock Check,Shared new price list and rebate program; dealer showed interest.,Neutral,18,-0.101,VIP Nurture,0
+E000240,D016,2025-11-01,Email,Follow-up,Routine check-in completed; no urgent issues.,Positive,60,0.915,Loyalty Follow-up,0
+E000241,D016,2025-08-29,Phone,Relationship,Shared new price list and rebate program; dealer showed interest.,Neutral,58,0.147,VIP Nurture,0
+E000242,D016,2025-03-07,Teams,Promotion,Routine check-in completed; no urgent issues.,Needs follow-up,13,-0.548,Project Push,0
+E000243,D016,2025-07-19,Phone,Stock Check,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,1,-0.255,Project Push,0
+E000244,D016,2024-07-06,Teams,Relationship,Shared new price list and rebate program; dealer showed interest.,Positive,13,0.807,Loyalty Follow-up,0
+E000245,D016,2024-05-22,Phone,Payment,Confirmed delivery schedule and updated contact details.,Needs follow-up,19,-0.638,Loyalty Follow-up,1
+E000246,D016,2025-12-10,WhatsApp,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Neutral,46,-0.263,Monthly Promo,1
+E000247,D016,2025-12-15,Teams,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Neutral,57,0.026,Loyalty Follow-up,0
+E000248,D017,2024-09-24,On-site Visit,Promotion,Confirmed delivery schedule and updated contact details.,Positive,69,0.731,Monthly Promo,0
+E000249,D017,2026-02-03,Teams,Complaint,Routine check-in completed; no urgent issues.,Positive,59,0.907,Loyalty Follow-up,0
+E000250,D017,2025-08-02,WhatsApp,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Positive,63,0.621,Project Push,0
+E000251,D017,2025-10-17,Teams,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,60,-0.694,Loyalty Follow-up,0
+E000252,D017,2024-08-09,Phone,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,63,0.708,Project Push,0
+E000253,D017,2024-05-31,WhatsApp,Promotion,Confirmed delivery schedule and updated contact details.,Neutral,62,-0.039,Loyalty Follow-up,1
+E000254,D017,2025-08-12,Phone,Stock Check,Confirmed delivery schedule and updated contact details.,Positive,20,0.73,Loyalty Follow-up,0
+E000255,D017,2025-09-20,WhatsApp,Payment,Routine check-in completed; no urgent issues.,Neutral,71,-0.149,Project Push,0
+E000256,D017,2025-11-13,WhatsApp,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,19,0.721,Loyalty Follow-up,0
+E000257,D017,2026-01-03,Phone,Follow-up,Routine check-in completed; no urgent issues.,Needs follow-up,43,-0.326,Monthly Promo,0
+E000258,D017,2024-10-30,On-site Visit,Stock Check,Routine check-in completed; no urgent issues.,Needs follow-up,13,-0.38,Loyalty Follow-up,0
+E000259,D017,2024-08-31,Phone,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,68,-0.345,Loyalty Follow-up,0
+E000260,D017,2025-06-24,On-site Visit,Complaint,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,62,-0.553,Loyalty Follow-up,0
+E000261,D017,2024-07-15,On-site Visit,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,27,0.587,Monthly Promo,0
+E000262,D017,2024-05-13,Teams,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,46,0.062,Monthly Promo,0
+E000263,D017,2025-03-10,Email,Promotion,Routine check-in completed; no urgent issues.,Neutral,34,0.122,Monthly Promo,1
+E000264,D017,2024-10-19,WhatsApp,Promotion,Routine check-in completed; no urgent issues.,Needs follow-up,9,-0.399,Loyalty Follow-up,0
+E000265,D017,2025-12-01,Email,Payment,Discussed monthly promotion and upcoming stock replenishment.,Neutral,2,0.063,Loyalty Follow-up,0
+E000266,D017,2025-03-31,Teams,Follow-up,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,25,-0.626,Project Push,0
+E000267,D017,2025-10-03,Phone,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,19,-0.409,VIP Nurture,1
+E000268,D017,2024-04-24,Teams,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,40,-0.114,VIP Nurture,0
+E000269,D017,2024-06-15,On-site Visit,Payment,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,69,-0.55,Loyalty Follow-up,1
+E000270,D018,2024-09-10,WhatsApp,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,34,-0.233,Loyalty Follow-up,0
+E000271,D018,2024-12-10,WhatsApp,Relationship,Confirmed delivery schedule and updated contact details.,Neutral,56,0.034,Project Push,1
+E000272,D018,2025-05-07,Phone,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Positive,30,0.881,Monthly Promo,1
+E000273,D018,2024-10-25,Email,Payment,Routine check-in completed; no urgent issues.,Positive,58,0.712,Monthly Promo,0
+E000274,D018,2025-08-27,On-site Visit,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,53,-0.375,Project Push,0
+E000275,D018,2025-04-13,Email,Payment,Shared new price list and rebate program; dealer showed interest.,Positive,25,0.629,VIP Nurture,0
+E000276,D018,2025-04-28,Email,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,21,0.55,Monthly Promo,0
+E000277,D018,2025-11-06,On-site Visit,Promotion,Shared new price list and rebate program; dealer showed interest.,Positive,68,0.944,Loyalty Follow-up,1
+E000278,D019,2025-11-17,On-site Visit,Promotion,Confirmed delivery schedule and updated contact details.,Needs follow-up,14,-0.563,VIP Nurture,1
+E000279,D019,2024-05-08,Email,Payment,Shared new price list and rebate program; dealer showed interest.,Positive,33,0.727,Loyalty Follow-up,0
+E000280,D019,2025-02-08,Phone,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Neutral,57,0.269,Monthly Promo,0
+E000281,D019,2025-03-19,On-site Visit,Stock Check,Routine check-in completed; no urgent issues.,Needs follow-up,48,-0.519,Monthly Promo,1
+E000282,D019,2025-04-21,Email,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,20,0.772,Monthly Promo,0
+E000283,D019,2024-09-20,Phone,Payment,Shared new price list and rebate program; dealer showed interest.,Positive,30,0.864,Project Push,0
+E000284,D019,2024-06-30,Phone,Promotion,Confirmed delivery schedule and updated contact details.,Positive,2,0.852,VIP Nurture,0
+E000285,D019,2025-05-26,On-site Visit,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,14,-0.752,Project Push,0
+E000286,D019,2025-02-23,Phone,Follow-up,Confirmed delivery schedule and updated contact details.,Needs follow-up,22,-0.422,Project Push,0
+E000287,D019,2025-09-10,Teams,Stock Check,Routine check-in completed; no urgent issues.,Neutral,39,0.114,Project Push,0
+E000288,D019,2025-11-30,Teams,Payment,Routine check-in completed; no urgent issues.,Positive,36,0.843,Project Push,0
+E000289,D019,2026-01-15,On-site Visit,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,13,0.957,Project Push,0
+E000290,D020,2025-12-07,Email,Promotion,Positive feedback on last delivery; open to cross-sell promotions.,Positive,33,0.624,VIP Nurture,0
+E000291,D020,2024-10-23,Phone,Complaint,Confirmed delivery schedule and updated contact details.,Needs follow-up,27,-0.384,VIP Nurture,0
+E000292,D020,2025-01-14,Phone,Promotion,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,52,-0.554,Loyalty Follow-up,0
+E000293,D020,2024-05-29,Teams,Complaint,Confirmed delivery schedule and updated contact details.,Positive,43,0.73,Project Push,0
+E000294,D020,2024-12-08,Phone,Follow-up,Confirmed delivery schedule and updated contact details.,Needs follow-up,19,-0.423,Project Push,0
+E000295,D020,2024-12-03,WhatsApp,Stock Check,Routine check-in completed; no urgent issues.,Neutral,68,0.003,Monthly Promo,0
+E000296,D020,2026-02-14,Email,Payment,Positive feedback on last delivery; open to cross-sell promotions.,Positive,67,0.851,Loyalty Follow-up,0
+E000297,D020,2025-04-18,On-site Visit,Payment,Confirmed delivery schedule and updated contact details.,Needs follow-up,22,-0.568,Loyalty Follow-up,0
+E000298,D020,2025-05-05,Email,Promotion,Confirmed delivery schedule and updated contact details.,Neutral,63,-0.106,VIP Nurture,1
+E000299,D020,2025-05-17,On-site Visit,Complaint,Confirmed delivery schedule and updated contact details.,Neutral,57,0.109,Project Push,1
+E000300,D020,2024-12-02,On-site Visit,Relationship,Shared new price list and rebate program; dealer showed interest.,Neutral,9,0.19,Loyalty Follow-up,1
+E000301,D020,2025-01-03,Email,Stock Check,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,25,-0.441,Loyalty Follow-up,1
+E000302,D020,2025-08-28,WhatsApp,Payment,Shared new price list and rebate program; dealer showed interest.,Positive,6,0.781,Monthly Promo,0
+E000303,D020,2025-01-13,WhatsApp,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Neutral,33,-0.056,Project Push,0
+E000304,D020,2025-01-18,WhatsApp,Relationship,Confirmed delivery schedule and updated contact details.,Needs follow-up,55,-0.609,VIP Nurture,0
+E000305,D020,2024-04-09,Teams,Promotion,Confirmed delivery schedule and updated contact details.,Needs follow-up,17,-0.449,Loyalty Follow-up,0
+E000306,D020,2024-06-29,Phone,Payment,Confirmed delivery schedule and updated contact details.,Needs follow-up,35,-0.484,Monthly Promo,0
+E000307,D020,2024-08-25,On-site Visit,Relationship,Confirmed delivery schedule and updated contact details.,Neutral,48,0.064,VIP Nurture,0
+E000308,D021,2025-02-04,Phone,Follow-up,Shared new price list and rebate program; dealer showed interest.,Positive,19,0.86,Loyalty Follow-up,0
+E000309,D021,2024-04-14,On-site Visit,Complaint,Shared new price list and rebate program; dealer showed interest.,Positive,34,0.86,VIP Nurture,0
+E000310,D021,2025-04-12,On-site Visit,Complaint,Routine check-in completed; no urgent issues.,Neutral,27,0.028,Monthly Promo,0
+E000311,D021,2024-08-04,WhatsApp,Stock Check,Confirmed delivery schedule and updated contact details.,Neutral,6,-0.155,Monthly Promo,0
+E000312,D021,2026-01-27,Phone,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Neutral,13,-0.041,Project Push,0
+E000313,D021,2024-07-29,On-site Visit,Promotion,Confirmed delivery schedule and updated contact details.,Positive,66,0.651,Loyalty Follow-up,1
+E000314,D021,2024-05-28,Teams,Payment,Shared new price list and rebate program; dealer showed interest.,Positive,36,0.851,Loyalty Follow-up,0
+E000315,D021,2026-02-03,Phone,Follow-up,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,61,-0.464,Monthly Promo,0
+E000316,D021,2024-04-19,Teams,Stock Check,Routine check-in completed; no urgent issues.,Needs follow-up,22,-0.445,Loyalty Follow-up,0
+E000317,D021,2024-08-03,Teams,Promotion,Shared new price list and rebate program; dealer showed interest.,Positive,67,0.766,Loyalty Follow-up,0
+E000318,D021,2024-08-24,WhatsApp,Promotion,Routine check-in completed; no urgent issues.,Needs follow-up,22,-0.273,Monthly Promo,0
+E000319,D021,2025-10-15,WhatsApp,Relationship,Shared new price list and rebate program; dealer showed interest.,Neutral,42,0.123,Loyalty Follow-up,1
+E000320,D021,2025-02-20,Phone,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,59,-0.457,Monthly Promo,1
+E000321,D021,2025-01-12,Email,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Neutral,20,0.099,Loyalty Follow-up,0
+E000322,D022,2024-12-30,WhatsApp,Follow-up,Shared new price list and rebate program; dealer showed interest.,Neutral,51,0.068,VIP Nurture,1
+E000323,D022,2024-10-16,WhatsApp,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,33,-0.55,Monthly Promo,0
+E000324,D022,2025-05-26,Phone,Complaint,Confirmed delivery schedule and updated contact details.,Neutral,56,-0.122,VIP Nurture,0
+E000325,D022,2025-07-18,Phone,Relationship,Shared new price list and rebate program; dealer showed interest.,Neutral,19,-0.029,VIP Nurture,0
+E000326,D022,2025-05-15,Email,Complaint,Confirmed delivery schedule and updated contact details.,Positive,65,0.589,Project Push,0
+E000327,D022,2025-07-24,WhatsApp,Promotion,Routine check-in completed; no urgent issues.,Positive,2,0.707,Project Push,1
+E000328,D022,2026-01-22,On-site Visit,Complaint,Routine check-in completed; no urgent issues.,Neutral,44,-0.029,Monthly Promo,1
+E000329,D022,2025-10-02,WhatsApp,Promotion,Routine check-in completed; no urgent issues.,Neutral,11,0.166,Monthly Promo,1
+E000330,D022,2026-01-25,WhatsApp,Follow-up,Routine check-in completed; no urgent issues.,Positive,42,0.641,Monthly Promo,0
+E000331,D022,2025-08-09,Phone,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,20,-0.126,Project Push,0
+E000332,D022,2024-10-08,Email,Stock Check,Confirmed delivery schedule and updated contact details.,Positive,6,0.743,Loyalty Follow-up,0
+E000333,D022,2024-08-01,WhatsApp,Relationship,Shared new price list and rebate program; dealer showed interest.,Neutral,56,-0.299,VIP Nurture,0
+E000334,D023,2025-11-09,Phone,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,64,-0.658,VIP Nurture,0
+E000335,D023,2026-01-03,Email,Complaint,Routine check-in completed; no urgent issues.,Positive,42,0.805,Loyalty Follow-up,0
+E000336,D023,2024-10-21,Phone,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,9,-0.364,Loyalty Follow-up,0
+E000337,D023,2025-03-21,Phone,Relationship,Confirmed delivery schedule and updated contact details.,Neutral,23,0.079,Loyalty Follow-up,0
+E000338,D023,2024-09-28,Teams,Stock Check,Routine check-in completed; no urgent issues.,Positive,38,0.889,VIP Nurture,0
+E000339,D023,2025-11-11,Phone,Promotion,Shared new price list and rebate program; dealer showed interest.,Positive,25,0.787,Monthly Promo,0
+E000340,D023,2025-04-18,Phone,Complaint,Confirmed delivery schedule and updated contact details.,Positive,3,0.941,VIP Nurture,0
+E000341,D023,2024-09-21,Email,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,27,-0.529,Monthly Promo,1
+E000342,D023,2025-12-22,Teams,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,9,-0.493,Project Push,0
+E000343,D023,2024-09-26,On-site Visit,Promotion,Routine check-in completed; no urgent issues.,Neutral,40,0.078,Monthly Promo,0
+E000344,D023,2024-11-14,Phone,Complaint,Confirmed delivery schedule and updated contact details.,Positive,70,0.782,Project Push,1
+E000345,D024,2025-06-12,Teams,Promotion,Routine check-in completed; no urgent issues.,Positive,11,0.905,Loyalty Follow-up,0
+E000346,D024,2025-07-25,WhatsApp,Follow-up,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,34,-0.357,VIP Nurture,1
+E000347,D024,2025-07-15,Teams,Complaint,Routine check-in completed; no urgent issues.,Neutral,9,0.156,Project Push,1
+E000348,D024,2025-12-13,WhatsApp,Relationship,Shared new price list and rebate program; dealer showed interest.,Positive,56,0.688,Loyalty Follow-up,0
+E000349,D024,2024-10-22,WhatsApp,Follow-up,Shared new price list and rebate program; dealer showed interest.,Positive,34,0.639,Monthly Promo,0
+E000350,D024,2025-08-17,Phone,Payment,Routine check-in completed; no urgent issues.,Positive,55,0.725,Loyalty Follow-up,0
+E000351,D024,2025-03-29,Teams,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,50,-0.621,VIP Nurture,0
+E000352,D024,2026-01-08,WhatsApp,Payment,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,50,-0.852,VIP Nurture,1
+E000353,D024,2026-01-06,On-site Visit,Relationship,Shared new price list and rebate program; dealer showed interest.,Neutral,43,-0.17,Monthly Promo,0
+E000354,D024,2025-05-18,Phone,Promotion,Shared new price list and rebate program; dealer showed interest.,Neutral,45,-0.01,Loyalty Follow-up,0
+E000355,D024,2024-12-25,Phone,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,60,0.833,Project Push,0
+E000356,D024,2024-09-04,Phone,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,13,-0.356,Loyalty Follow-up,1
+E000357,D024,2024-04-18,Teams,Promotion,Routine check-in completed; no urgent issues.,Neutral,29,0.08,Project Push,1
+E000358,D024,2024-09-05,Teams,Stock Check,Confirmed delivery schedule and updated contact details.,Needs follow-up,44,-0.692,VIP Nurture,0
+E000359,D025,2024-09-05,Phone,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Neutral,22,-0.041,VIP Nurture,0
+E000360,D025,2025-05-20,Email,Complaint,Routine check-in completed; no urgent issues.,Needs follow-up,38,-0.438,Project Push,0
+E000361,D025,2025-03-12,On-site Visit,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,71,0.626,Loyalty Follow-up,0
+E000362,D025,2025-05-04,Email,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,21,0.827,Project Push,0
+E000363,D025,2026-01-24,Teams,Follow-up,Routine check-in completed; no urgent issues.,Neutral,67,-0.288,Monthly Promo,1
+E000364,D025,2025-05-12,On-site Visit,Follow-up,Shared new price list and rebate program; dealer showed interest.,Positive,67,0.703,Monthly Promo,0
+E000365,D025,2024-04-07,On-site Visit,Complaint,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,2,-0.263,VIP Nurture,0
+E000366,D025,2025-02-07,Teams,Promotion,Routine check-in completed; no urgent issues.,Positive,17,0.908,VIP Nurture,0
+E000367,D025,2024-04-14,Phone,Payment,Routine check-in completed; no urgent issues.,Positive,29,1.0,VIP Nurture,0
+E000368,D025,2025-05-16,Teams,Promotion,Routine check-in completed; no urgent issues.,Needs follow-up,21,-0.427,Loyalty Follow-up,1
+E000369,D025,2025-05-14,Teams,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Neutral,57,0.029,Monthly Promo,0
+E000370,D025,2026-02-02,Email,Follow-up,Confirmed delivery schedule and updated contact details.,Neutral,31,0.007,Loyalty Follow-up,0
+E000371,D025,2025-01-09,WhatsApp,Promotion,Shared new price list and rebate program; dealer showed interest.,Neutral,63,0.034,Loyalty Follow-up,0
+E000372,D025,2024-12-14,Phone,Stock Check,Routine check-in completed; no urgent issues.,Needs follow-up,38,-0.636,Project Push,1
+E000373,D025,2024-06-08,WhatsApp,Payment,Confirmed delivery schedule and updated contact details.,Needs follow-up,1,-0.464,Loyalty Follow-up,0
+E000374,D025,2024-12-31,WhatsApp,Relationship,Routine check-in completed; no urgent issues.,Needs follow-up,16,-0.377,VIP Nurture,1
+E000375,D025,2025-03-17,Email,Promotion,Confirmed delivery schedule and updated contact details.,Positive,71,0.633,VIP Nurture,0
+E000376,D026,2026-02-16,Teams,Stock Check,Routine check-in completed; no urgent issues.,Neutral,69,0.141,Monthly Promo,1
+E000377,D026,2025-11-28,Teams,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Neutral,22,0.173,Monthly Promo,0
+E000378,D026,2025-10-13,On-site Visit,Complaint,Shared new price list and rebate program; dealer showed interest.,Positive,65,0.927,Loyalty Follow-up,0
+E000379,D026,2025-08-02,Phone,Follow-up,Routine check-in completed; no urgent issues.,Neutral,66,-0.03,VIP Nurture,0
+E000380,D026,2024-09-20,Phone,Stock Check,Shared new price list and rebate program; dealer showed interest.,Positive,14,0.598,Monthly Promo,1
+E000381,D026,2024-06-12,WhatsApp,Complaint,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,39,-0.595,VIP Nurture,0
+E000382,D026,2026-02-07,Phone,Promotion,Routine check-in completed; no urgent issues.,Positive,61,0.799,Project Push,0
+E000383,D026,2024-10-24,Email,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Neutral,69,0.078,Monthly Promo,1
+E000384,D026,2025-07-18,Email,Follow-up,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,32,-0.556,Project Push,1
+E000385,D026,2025-09-18,Phone,Follow-up,Shared new price list and rebate program; dealer showed interest.,Positive,17,0.694,Loyalty Follow-up,0
+E000386,D026,2025-06-11,Email,Complaint,Shared new price list and rebate program; dealer showed interest.,Positive,71,0.674,Loyalty Follow-up,1
+E000387,D026,2025-12-08,Phone,Payment,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,36,-0.449,VIP Nurture,0
+E000388,D026,2025-05-04,Email,Promotion,Routine check-in completed; no urgent issues.,Needs follow-up,51,-0.312,Project Push,0
+E000389,D026,2025-11-12,Teams,Payment,Shared new price list and rebate program; dealer showed interest.,Neutral,17,0.024,Monthly Promo,0
+E000390,D026,2024-11-29,Teams,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,51,-0.361,Loyalty Follow-up,0
+E000391,D026,2025-02-11,WhatsApp,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Positive,53,0.746,Loyalty Follow-up,1
+E000392,D026,2026-01-06,On-site Visit,Promotion,Shared new price list and rebate program; dealer showed interest.,Positive,61,0.797,Project Push,0
+E000393,D027,2025-09-07,Phone,Complaint,Confirmed delivery schedule and updated contact details.,Positive,23,0.789,Loyalty Follow-up,0
+E000394,D027,2024-08-27,Phone,Follow-up,Routine check-in completed; no urgent issues.,Needs follow-up,55,-0.285,Loyalty Follow-up,0
+E000395,D027,2024-06-10,WhatsApp,Promotion,Confirmed delivery schedule and updated contact details.,Neutral,51,-0.205,Loyalty Follow-up,0
+E000396,D027,2025-04-23,On-site Visit,Relationship,Confirmed delivery schedule and updated contact details.,Needs follow-up,27,-0.543,Monthly Promo,0
+E000397,D027,2025-07-12,Email,Follow-up,Confirmed delivery schedule and updated contact details.,Needs follow-up,33,-0.491,VIP Nurture,0
+E000398,D027,2024-05-22,Phone,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,8,-0.337,Loyalty Follow-up,0
+E000399,D027,2025-07-20,On-site Visit,Promotion,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,41,-0.247,VIP Nurture,0
+E000400,D027,2026-02-11,Email,Payment,Shared new price list and rebate program; dealer showed interest.,Neutral,58,-0.199,Monthly Promo,1
+E000401,D028,2025-07-03,On-site Visit,Follow-up,Shared new price list and rebate program; dealer showed interest.,Neutral,25,0.034,Project Push,0
+E000402,D028,2024-10-24,On-site Visit,Payment,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,8,-0.37,VIP Nurture,0
+E000403,D028,2024-05-05,On-site Visit,Follow-up,Confirmed delivery schedule and updated contact details.,Positive,7,0.542,Project Push,0
+E000404,D028,2025-05-22,On-site Visit,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,55,-0.44,Project Push,0
+E000405,D028,2024-11-12,Phone,Follow-up,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,44,-0.505,Monthly Promo,0
+E000406,D028,2025-05-01,Teams,Payment,Confirmed delivery schedule and updated contact details.,Needs follow-up,14,-0.605,Project Push,1
+E000407,D028,2024-10-08,Email,Follow-up,Shared new price list and rebate program; dealer showed interest.,Positive,70,0.589,Monthly Promo,1
+E000408,D028,2026-01-11,Phone,Relationship,Confirmed delivery schedule and updated contact details.,Needs follow-up,42,-0.415,VIP Nurture,0
+E000409,D028,2025-04-25,On-site Visit,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,61,0.76,VIP Nurture,1
+E000410,D028,2025-04-15,WhatsApp,Complaint,Shared new price list and rebate program; dealer showed interest.,Neutral,7,-0.073,Loyalty Follow-up,0
+E000411,D028,2025-03-25,Phone,Relationship,Routine check-in completed; no urgent issues.,Positive,58,0.876,VIP Nurture,1
+E000412,D028,2025-07-18,Phone,Payment,Shared new price list and rebate program; dealer showed interest.,Neutral,30,0.253,Monthly Promo,0
+E000413,D028,2024-11-27,On-site Visit,Relationship,Routine check-in completed; no urgent issues.,Neutral,42,0.017,Loyalty Follow-up,1
+E000414,D028,2025-09-20,Teams,Payment,Confirmed delivery schedule and updated contact details.,Neutral,37,-0.209,VIP Nurture,0
+E000415,D028,2025-01-14,Email,Complaint,Shared new price list and rebate program; dealer showed interest.,Neutral,47,0.128,Monthly Promo,0
+E000416,D028,2025-03-05,On-site Visit,Stock Check,Confirmed delivery schedule and updated contact details.,Positive,51,0.728,VIP Nurture,1
+E000417,D028,2025-02-09,WhatsApp,Promotion,Confirmed delivery schedule and updated contact details.,Needs follow-up,9,-0.467,Project Push,1
+E000418,D029,2025-05-11,Teams,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,37,-0.516,Loyalty Follow-up,0
+E000419,D029,2024-12-21,Teams,Payment,Confirmed delivery schedule and updated contact details.,Neutral,40,-0.213,Monthly Promo,0
+E000420,D029,2024-11-18,Email,Promotion,Confirmed delivery schedule and updated contact details.,Positive,24,0.823,Loyalty Follow-up,0
+E000421,D029,2025-09-21,Phone,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,58,0.682,Loyalty Follow-up,1
+E000422,D029,2025-11-29,Teams,Payment,Confirmed delivery schedule and updated contact details.,Positive,68,0.751,Project Push,0
+E000423,D029,2025-12-11,Phone,Relationship,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,29,-0.318,Project Push,0
+E000424,D029,2025-09-28,WhatsApp,Complaint,Confirmed delivery schedule and updated contact details.,Positive,1,0.767,VIP Nurture,1
+E000425,D029,2024-07-16,Teams,Payment,Routine check-in completed; no urgent issues.,Positive,50,0.776,VIP Nurture,0
+E000426,D029,2024-06-02,WhatsApp,Payment,Discussed monthly promotion and upcoming stock replenishment.,Positive,35,0.587,Monthly Promo,0
+E000427,D030,2025-03-01,Teams,Promotion,Confirmed delivery schedule and updated contact details.,Positive,39,0.707,Loyalty Follow-up,0
+E000428,D030,2025-01-19,On-site Visit,Promotion,Shared new price list and rebate program; dealer showed interest.,Neutral,30,0.169,Loyalty Follow-up,0
+E000429,D030,2025-11-21,Phone,Follow-up,Dealer won a new housing project; expects higher cement volume next month.,Positive,49,0.806,Project Push,0
+E000430,D030,2024-04-11,On-site Visit,Promotion,Routine check-in completed; no urgent issues.,Needs follow-up,6,-0.402,Project Push,0
+E000431,D030,2025-06-18,Email,Follow-up,Confirmed delivery schedule and updated contact details.,Positive,48,0.967,VIP Nurture,0
+E000432,D030,2025-12-17,Teams,Follow-up,Dealer won a new housing project; expects higher cement volume next month.,Positive,6,0.736,VIP Nurture,1
+E000433,D030,2024-08-23,WhatsApp,Complaint,Confirmed delivery schedule and updated contact details.,Positive,24,0.756,Project Push,1
+E000434,D030,2024-10-26,On-site Visit,Payment,Shared new price list and rebate program; dealer showed interest.,Neutral,6,-0.03,Loyalty Follow-up,0
+E000435,D030,2025-09-24,Phone,Promotion,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,71,-0.414,VIP Nurture,0
+E000436,D030,2025-03-12,WhatsApp,Relationship,Shared new price list and rebate program; dealer showed interest.,Neutral,14,0.088,Monthly Promo,0
+E000437,D030,2024-06-20,WhatsApp,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,2,-0.378,VIP Nurture,0
+E000438,D030,2025-04-05,Phone,Promotion,Confirmed delivery schedule and updated contact details.,Needs follow-up,10,-0.369,VIP Nurture,0
+E000439,D030,2025-03-02,Email,Complaint,Shared new price list and rebate program; dealer showed interest.,Positive,27,0.792,Monthly Promo,0
+E000440,D030,2024-06-14,Teams,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Neutral,9,0.095,Project Push,0
+E000441,D030,2024-05-20,On-site Visit,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,32,0.774,Monthly Promo,1
+E000442,D031,2025-05-23,Phone,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Positive,51,0.828,Loyalty Follow-up,0
+E000443,D031,2024-10-17,Email,Promotion,Confirmed delivery schedule and updated contact details.,Positive,54,0.683,Project Push,1
+E000444,D031,2024-12-28,Phone,Stock Check,Shared new price list and rebate program; dealer showed interest.,Positive,37,0.785,Loyalty Follow-up,0
+E000445,D031,2024-04-20,Phone,Stock Check,Confirmed delivery schedule and updated contact details.,Neutral,39,-0.03,VIP Nurture,0
+E000446,D031,2025-11-15,Teams,Stock Check,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,12,-0.506,VIP Nurture,1
+E000447,D031,2026-02-20,Email,Relationship,Positive feedback on last delivery; open to cross-sell promotions.,Positive,66,0.785,Monthly Promo,0
+E000448,D031,2024-05-04,Phone,Relationship,Confirmed delivery schedule and updated contact details.,Neutral,71,0.196,Monthly Promo,0
+E000449,D031,2025-04-26,Phone,Stock Check,Routine check-in completed; no urgent issues.,Positive,14,0.916,Project Push,1
+E000450,D031,2026-01-23,Email,Payment,Positive feedback on last delivery; open to cross-sell promotions.,Neutral,10,0.108,Monthly Promo,1
+E000451,D031,2024-06-05,On-site Visit,Complaint,Shared new price list and rebate program; dealer showed interest.,Positive,5,0.94,VIP Nurture,0
+E000452,D031,2025-02-04,On-site Visit,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Positive,69,0.752,Project Push,0
+E000453,D031,2024-11-20,WhatsApp,Complaint,Confirmed delivery schedule and updated contact details.,Positive,26,0.824,Project Push,1
+E000454,D031,2025-10-25,Email,Payment,Confirmed delivery schedule and updated contact details.,Neutral,26,-0.105,Loyalty Follow-up,0
+E000455,D031,2024-10-03,On-site Visit,Stock Check,Shared new price list and rebate program; dealer showed interest.,Positive,40,0.964,Monthly Promo,0
+E000456,D031,2024-10-21,Phone,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Positive,37,0.745,Project Push,1
+E000457,D031,2025-12-30,WhatsApp,Complaint,Dealer won a new housing project; expects higher cement volume next month.,Positive,66,0.487,Monthly Promo,1
+E000458,D031,2024-08-16,Email,Relationship,Confirmed delivery schedule and updated contact details.,Positive,53,0.576,Loyalty Follow-up,0
+E000459,D031,2024-11-07,WhatsApp,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,43,0.858,Project Push,0
+E000460,D031,2024-11-11,On-site Visit,Payment,Discussed monthly promotion and upcoming stock replenishment.,Neutral,34,0.033,Loyalty Follow-up,0
+E000461,D031,2025-06-26,WhatsApp,Stock Check,Routine check-in completed; no urgent issues.,Neutral,38,-0.01,VIP Nurture,1
+E000462,D031,2025-07-12,WhatsApp,Payment,Confirmed delivery schedule and updated contact details.,Neutral,68,0.089,Monthly Promo,0
+E000463,D032,2025-08-03,On-site Visit,Complaint,Confirmed delivery schedule and updated contact details.,Needs follow-up,65,-0.537,Loyalty Follow-up,1
+E000464,D032,2024-05-29,On-site Visit,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Neutral,44,-0.026,VIP Nurture,0
+E000465,D032,2024-11-02,WhatsApp,Complaint,Routine check-in completed; no urgent issues.,Positive,7,0.775,Project Push,1
+E000466,D032,2025-11-17,Email,Complaint,Confirmed delivery schedule and updated contact details.,Positive,16,0.833,VIP Nurture,1
+E000467,D032,2024-04-30,On-site Visit,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,5,0.681,VIP Nurture,0
+E000468,D032,2024-05-18,Teams,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Neutral,24,0.038,Project Push,1
+E000469,D032,2024-06-09,WhatsApp,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,45,-0.416,VIP Nurture,0
+E000470,D032,2024-09-14,Phone,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Positive,35,0.696,Monthly Promo,0
+E000471,D032,2025-04-18,Email,Stock Check,Routine check-in completed; no urgent issues.,Neutral,66,-0.046,Loyalty Follow-up,0
+E000472,D032,2024-12-22,WhatsApp,Payment,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,18,-0.641,Project Push,0
+E000473,D033,2025-08-21,On-site Visit,Payment,Confirmed delivery schedule and updated contact details.,Positive,12,0.703,Project Push,1
+E000474,D033,2025-12-29,Phone,Promotion,Positive feedback on last delivery; open to cross-sell promotions.,Positive,40,0.624,Monthly Promo,1
+E000475,D033,2025-05-01,Teams,Complaint,Confirmed delivery schedule and updated contact details.,Needs follow-up,32,-0.461,VIP Nurture,1
+E000476,D033,2025-06-26,Email,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,38,0.802,Project Push,0
+E000477,D033,2025-03-14,Phone,Complaint,Routine check-in completed; no urgent issues.,Neutral,16,0.048,Project Push,0
+E000478,D033,2025-12-05,Teams,Stock Check,Dealer won a new housing project; expects higher cement volume next month.,Neutral,22,-0.037,Loyalty Follow-up,1
+E000479,D033,2025-04-30,Teams,Promotion,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,56,-0.555,VIP Nurture,0
+E000480,D033,2024-12-17,Phone,Payment,Discussed monthly promotion and upcoming stock replenishment.,Positive,46,0.753,Loyalty Follow-up,0
+E000481,D033,2026-01-03,Email,Relationship,Dealer won a new housing project; expects higher cement volume next month.,Positive,61,0.842,Project Push,1
+E000482,D033,2024-10-08,Phone,Follow-up,Routine check-in completed; no urgent issues.,Positive,37,0.796,Monthly Promo,0
+E000483,D033,2024-05-19,Teams,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,50,-0.352,VIP Nurture,0
+E000484,D033,2024-05-13,On-site Visit,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,71,-0.37,Project Push,0
+E000485,D033,2025-05-31,WhatsApp,Payment,Routine check-in completed; no urgent issues.,Positive,61,0.807,VIP Nurture,0
+E000486,D033,2025-08-10,WhatsApp,Stock Check,Confirmed delivery schedule and updated contact details.,Positive,25,0.593,VIP Nurture,1
+E000487,D033,2025-12-04,On-site Visit,Follow-up,Dealer won a new housing project; expects higher cement volume next month.,Needs follow-up,1,-0.434,Project Push,0
+E000488,D033,2025-12-26,On-site Visit,Stock Check,Positive feedback on last delivery; open to cross-sell promotions.,Neutral,33,0.108,Monthly Promo,0
+E000489,D033,2024-09-30,WhatsApp,Payment,Confirmed delivery schedule and updated contact details.,Positive,53,0.594,Loyalty Follow-up,0
+E000490,D033,2024-09-24,Phone,Payment,Discussed monthly promotion and upcoming stock replenishment.,Neutral,39,-0.074,VIP Nurture,0
+E000491,D034,2024-12-17,Phone,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Neutral,34,-0.196,Loyalty Follow-up,0
+E000492,D034,2024-10-04,WhatsApp,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Neutral,19,0.011,Project Push,0
+E000493,D034,2024-09-01,WhatsApp,Payment,Discussed monthly promotion and upcoming stock replenishment.,Positive,48,1.0,VIP Nurture,0
+E000494,D034,2025-04-21,On-site Visit,Relationship,Confirmed delivery schedule and updated contact details.,Needs follow-up,19,-0.441,Monthly Promo,0
+E000495,D034,2025-04-27,Phone,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,71,-0.405,Monthly Promo,1
+E000496,D034,2024-04-02,Phone,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Neutral,35,-0.075,VIP Nurture,0
+E000497,D034,2025-02-04,WhatsApp,Promotion,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,21,-0.68,Loyalty Follow-up,0
+E000498,D034,2025-09-14,Teams,Relationship,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,18,-0.395,VIP Nurture,0
+E000499,D034,2025-03-05,On-site Visit,Payment,Routine check-in completed; no urgent issues.,Positive,46,0.805,Loyalty Follow-up,0
+E000500,D034,2024-09-18,On-site Visit,Relationship,Routine check-in completed; no urgent issues.,Needs follow-up,33,-0.36,Project Push,0
+E000501,D034,2025-04-22,WhatsApp,Relationship,Confirmed delivery schedule and updated contact details.,Neutral,65,0.152,Project Push,0
+E000502,D034,2024-10-12,Email,Promotion,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,49,-0.24,Monthly Promo,0
+E000503,D034,2024-10-04,Email,Stock Check,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,21,-0.152,Loyalty Follow-up,0
+E000504,D034,2024-11-01,Teams,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Neutral,43,0.162,VIP Nurture,0
+E000505,D034,2025-05-30,On-site Visit,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Neutral,43,0.058,VIP Nurture,1
+E000506,D034,2025-08-23,On-site Visit,Complaint,Shared new price list and rebate program; dealer showed interest.,Positive,6,0.709,Loyalty Follow-up,0
+E000507,D034,2025-04-03,WhatsApp,Payment,Discussed monthly promotion and upcoming stock replenishment.,Positive,48,0.7,Project Push,1
+E000508,D034,2025-05-14,Teams,Follow-up,Confirmed delivery schedule and updated contact details.,Positive,10,0.789,VIP Nurture,1
+E000509,D034,2025-12-11,WhatsApp,Stock Check,Payment terms issue raised; requested extension to 60 days.,Neutral,60,-0.113,VIP Nurture,1
+E000510,D035,2024-09-09,Teams,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Positive,59,0.661,Monthly Promo,1
+E000511,D035,2024-06-13,Email,Complaint,Confirmed delivery schedule and updated contact details.,Positive,41,0.817,VIP Nurture,1
+E000512,D035,2024-09-03,On-site Visit,Stock Check,Confirmed delivery schedule and updated contact details.,Needs follow-up,33,-0.381,Loyalty Follow-up,0
+E000513,D035,2025-11-17,Phone,Payment,Shared new price list and rebate program; dealer showed interest.,Positive,8,0.932,Project Push,0
+E000514,D035,2025-07-19,Email,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,25,-0.526,Loyalty Follow-up,1
+E000515,D035,2025-01-29,WhatsApp,Payment,Discussed monthly promotion and upcoming stock replenishment.,Neutral,59,0.083,Monthly Promo,0
+E000516,D035,2024-06-17,On-site Visit,Relationship,Confirmed delivery schedule and updated contact details.,Needs follow-up,6,-0.544,Loyalty Follow-up,1
+E000517,D035,2024-04-28,WhatsApp,Complaint,Confirmed delivery schedule and updated contact details.,Positive,15,0.652,Project Push,1
+E000518,D035,2024-07-19,Teams,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Positive,55,0.877,Loyalty Follow-up,0
+E000519,D035,2025-01-05,Phone,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,16,-0.392,Loyalty Follow-up,0
+E000520,D035,2024-06-25,Phone,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Positive,48,0.904,Project Push,0
+E000521,D035,2024-06-18,On-site Visit,Relationship,Confirmed delivery schedule and updated contact details.,Needs follow-up,31,-0.618,VIP Nurture,1
+E000522,D035,2024-07-25,Teams,Complaint,Confirmed delivery schedule and updated contact details.,Neutral,4,-0.083,Loyalty Follow-up,1
+E000523,D035,2025-10-09,Teams,Payment,Shared new price list and rebate program; dealer showed interest.,Neutral,65,0.03,Monthly Promo,0
+E000524,D035,2025-01-31,WhatsApp,Relationship,Routine check-in completed; no urgent issues.,Positive,64,0.816,VIP Nurture,1
+E000525,D035,2025-09-26,On-site Visit,Relationship,Confirmed delivery schedule and updated contact details.,Needs follow-up,70,-0.64,Monthly Promo,0
+E000526,D035,2024-05-30,On-site Visit,Promotion,Shared new price list and rebate program; dealer showed interest.,Positive,57,0.836,Project Push,0
+E000527,D036,2026-02-19,WhatsApp,Payment,Dealer mentioned project delays; demand may drop for next 1-2 months.,Positive,38,0.696,Monthly Promo,0
+E000528,D036,2025-11-05,Email,Stock Check,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,62,-0.466,Project Push,0
+E000529,D036,2025-08-05,On-site Visit,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Neutral,28,-0.083,VIP Nurture,0
+E000530,D036,2025-05-03,On-site Visit,Payment,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,14,-0.217,VIP Nurture,0
+E000531,D036,2025-02-13,Teams,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,27,-0.454,Monthly Promo,0
+E000532,D036,2024-08-11,On-site Visit,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,41,0.721,Loyalty Follow-up,1
+E000533,D036,2024-07-24,Email,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,2,0.886,VIP Nurture,0
+E000534,D036,2024-06-16,Phone,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,62,-0.042,VIP Nurture,1
+E000535,D036,2024-06-05,On-site Visit,Complaint,Routine check-in completed; no urgent issues.,Needs follow-up,41,-0.506,Project Push,1
+E000536,D036,2024-12-16,WhatsApp,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,9,-0.463,Monthly Promo,1
+E000537,D036,2025-08-11,WhatsApp,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,69,-0.54,VIP Nurture,1
+E000538,D036,2025-07-02,Email,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,39,-0.642,Monthly Promo,0
+E000539,D036,2025-11-30,Teams,Stock Check,Competitor offered better rebate; dealer considering switching.,Needs follow-up,5,-0.463,Loyalty Follow-up,0
+E000540,D036,2024-07-08,Teams,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,64,0.758,Loyalty Follow-up,0
+E000541,D036,2024-07-23,WhatsApp,Complaint,Routine check-in completed; no urgent issues.,Neutral,44,-0.06,Loyalty Follow-up,1
+E000542,D036,2025-06-07,WhatsApp,Stock Check,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,61,-0.503,Loyalty Follow-up,1
+E000543,D036,2024-09-20,WhatsApp,Follow-up,Routine check-in completed; no urgent issues.,Neutral,55,-0.163,VIP Nurture,1
+E000544,D036,2024-10-19,Teams,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Positive,20,0.417,Monthly Promo,0
+E000545,D036,2025-10-10,Phone,Follow-up,Shared new price list and rebate program; dealer showed interest.,Positive,9,0.858,Loyalty Follow-up,1
+E000546,D036,2025-02-24,On-site Visit,Complaint,Routine check-in completed; no urgent issues.,Neutral,53,0.067,Loyalty Follow-up,0
+E000547,D036,2024-12-07,Teams,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Positive,54,0.782,Project Push,1
+E000548,D037,2025-03-30,Email,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Positive,71,0.661,Loyalty Follow-up,0
+E000549,D037,2026-02-05,Teams,Follow-up,Positive feedback on last delivery; open to cross-sell promotions.,Positive,6,0.791,VIP Nurture,1
+E000550,D037,2025-07-06,Teams,Stock Check,Shared new price list and rebate program; dealer showed interest.,Neutral,30,-0.036,Loyalty Follow-up,0
+E000551,D037,2024-09-15,Email,Complaint,Shared new price list and rebate program; dealer showed interest.,Positive,21,0.614,VIP Nurture,0
+E000552,D037,2024-09-29,Teams,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Neutral,45,-0.034,VIP Nurture,0
+E000553,D037,2026-02-19,Phone,Payment,Dealer won a new housing project; expects higher cement volume next month.,Neutral,6,0.026,Project Push,0
+E000554,D037,2024-06-25,WhatsApp,Stock Check,Confirmed delivery schedule and updated contact details.,Needs follow-up,21,-0.437,Loyalty Follow-up,1
+E000555,D037,2025-05-18,Email,Payment,Discussed monthly promotion and upcoming stock replenishment.,Positive,11,0.973,VIP Nurture,0
+E000556,D037,2024-12-10,Teams,Promotion,Shared new price list and rebate program; dealer showed interest.,Positive,71,0.641,Project Push,0
+E000557,D037,2024-04-01,Phone,Complaint,Routine check-in completed; no urgent issues.,Needs follow-up,1,-0.572,Loyalty Follow-up,0
+E000558,D037,2025-08-31,Phone,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,3,-0.553,Monthly Promo,0
+E000559,D037,2025-12-15,WhatsApp,Stock Check,Dealer won a new housing project; expects higher cement volume next month.,Needs follow-up,62,-0.427,Loyalty Follow-up,0
+E000560,D037,2025-09-03,On-site Visit,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Neutral,5,0.03,VIP Nurture,1
+E000561,D037,2025-12-06,WhatsApp,Relationship,Positive feedback on last delivery; open to cross-sell promotions.,Neutral,54,0.046,VIP Nurture,1
+E000562,D037,2025-02-28,Email,Payment,Routine check-in completed; no urgent issues.,Neutral,47,0.055,VIP Nurture,0
+E000563,D037,2025-04-30,WhatsApp,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,61,-0.493,VIP Nurture,1
+E000564,D037,2025-04-15,WhatsApp,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,54,-0.42,VIP Nurture,0
+E000565,D037,2025-09-18,On-site Visit,Complaint,Routine check-in completed; no urgent issues.,Positive,65,0.656,Monthly Promo,0
+E000566,D037,2025-12-28,Email,Relationship,Dealer won a new housing project; expects higher cement volume next month.,Neutral,27,0.023,Project Push,0
+E000567,D037,2025-05-25,Email,Relationship,Routine check-in completed; no urgent issues.,Needs follow-up,69,-0.428,VIP Nurture,0
+E000568,D037,2024-07-23,Teams,Payment,Confirmed delivery schedule and updated contact details.,Needs follow-up,67,-0.664,Loyalty Follow-up,0
+E000569,D037,2025-09-29,Teams,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Neutral,17,-0.141,VIP Nurture,0
+E000570,D038,2026-02-06,Phone,Stock Check,Requested quotation for bulk wire mesh; planning to expand product range.,Needs follow-up,54,-0.501,Monthly Promo,0
+E000571,D038,2024-04-18,Email,Payment,Discussed monthly promotion and upcoming stock replenishment.,Neutral,69,0.064,Loyalty Follow-up,1
+E000572,D038,2025-05-14,Phone,Relationship,Shared new price list and rebate program; dealer showed interest.,Neutral,47,0.08,Loyalty Follow-up,1
+E000573,D038,2025-11-10,Phone,Promotion,Routine check-in completed; no urgent issues.,Neutral,15,-0.055,Project Push,0
+E000574,D038,2024-10-27,Teams,Relationship,Confirmed delivery schedule and updated contact details.,Needs follow-up,32,-0.317,Monthly Promo,1
+E000575,D038,2025-11-01,On-site Visit,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Positive,68,0.542,Project Push,0
+E000576,D038,2025-12-08,Email,Stock Check,Requested quotation for bulk wire mesh; planning to expand product range.,Needs follow-up,6,-0.321,Project Push,0
+E000577,D038,2024-04-10,On-site Visit,Complaint,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,34,-0.247,Monthly Promo,0
+E000578,D038,2025-12-14,Email,Promotion,Dealer won a new housing project; expects higher cement volume next month.,Needs follow-up,37,-0.524,Project Push,1
+E000579,D038,2025-07-31,Teams,Payment,Discussed monthly promotion and upcoming stock replenishment.,Neutral,38,0.023,VIP Nurture,1
+E000580,D038,2025-11-26,WhatsApp,Payment,Requested quotation for bulk wire mesh; planning to expand product range.,Needs follow-up,58,-0.372,VIP Nurture,0
+E000581,D038,2025-12-25,Email,Follow-up,Requested quotation for bulk wire mesh; planning to expand product range.,Needs follow-up,36,-0.457,Project Push,0
+E000582,D038,2024-04-04,On-site Visit,Stock Check,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,13,-0.474,VIP Nurture,1
+E000583,D039,2024-12-18,Teams,Relationship,Confirmed delivery schedule and updated contact details.,Neutral,9,0.031,Monthly Promo,1
+E000584,D039,2025-05-21,WhatsApp,Relationship,Confirmed delivery schedule and updated contact details.,Positive,40,0.647,Project Push,0
+E000585,D039,2025-12-14,WhatsApp,Payment,Competitor offered better rebate; dealer considering switching.,Neutral,27,0.021,Project Push,0
+E000586,D039,2024-12-05,Email,Relationship,Confirmed delivery schedule and updated contact details.,Needs follow-up,9,-0.388,Loyalty Follow-up,0
+E000587,D039,2025-03-18,Email,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,30,-0.485,Loyalty Follow-up,0
+E000588,D039,2025-10-02,Email,Promotion,Routine check-in completed; no urgent issues.,Needs follow-up,61,-0.382,VIP Nurture,0
+E000589,D039,2025-09-29,On-site Visit,Promotion,Routine check-in completed; no urgent issues.,Neutral,61,0.229,Project Push,1
+E000590,D039,2024-04-11,Teams,Payment,Discussed monthly promotion and upcoming stock replenishment.,Positive,56,0.724,Project Push,0
+E000591,D039,2025-03-01,WhatsApp,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Positive,38,0.857,Loyalty Follow-up,1
+E000592,D039,2025-05-14,Email,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,21,-0.065,VIP Nurture,0
+E000593,D039,2025-05-15,Teams,Relationship,Confirmed delivery schedule and updated contact details.,Positive,3,0.872,Loyalty Follow-up,0
+E000594,D039,2024-04-19,On-site Visit,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Neutral,32,0.069,Project Push,0
+E000595,D039,2025-04-03,Phone,Follow-up,Routine check-in completed; no urgent issues.,Needs follow-up,55,-0.18,VIP Nurture,0
+E000596,D039,2025-10-05,WhatsApp,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Neutral,63,-0.114,VIP Nurture,0
+E000597,D039,2025-02-07,Teams,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,36,-0.545,Loyalty Follow-up,0
+E000598,D040,2024-12-25,Teams,Promotion,Routine check-in completed; no urgent issues.,Neutral,62,-0.158,VIP Nurture,1
+E000599,D040,2024-11-29,Phone,Payment,Routine check-in completed; no urgent issues.,Neutral,23,-0.138,VIP Nurture,0
+E000600,D040,2024-04-14,WhatsApp,Complaint,Routine check-in completed; no urgent issues.,Positive,44,0.593,Project Push,1
+E000601,D040,2026-02-25,Email,Stock Check,Confirmed delivery schedule and updated contact details.,Neutral,41,-0.167,Loyalty Follow-up,0
+E000602,D040,2024-07-14,Phone,Follow-up,Confirmed delivery schedule and updated contact details.,Neutral,35,-0.209,VIP Nurture,0
+E000603,D040,2025-05-02,WhatsApp,Relationship,Confirmed delivery schedule and updated contact details.,Neutral,51,-0.123,Loyalty Follow-up,0
+E000604,D040,2025-10-31,Email,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,50,-0.418,Monthly Promo,0
+E000605,D040,2025-01-27,Email,Relationship,Shared new price list and rebate program; dealer showed interest.,Positive,15,0.791,Monthly Promo,1
+E000606,D040,2025-08-28,WhatsApp,Stock Check,Shared new price list and rebate program; dealer showed interest.,Positive,32,0.527,Project Push,0
+E000607,D040,2025-09-26,Phone,Payment,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,43,-0.478,Project Push,0
+E000608,D040,2024-05-06,WhatsApp,Stock Check,Routine check-in completed; no urgent issues.,Positive,48,0.835,Project Push,0
+E000609,D040,2025-06-12,WhatsApp,Follow-up,Confirmed delivery schedule and updated contact details.,Positive,47,0.645,Monthly Promo,0
+E000610,D040,2025-01-03,On-site Visit,Promotion,Confirmed delivery schedule and updated contact details.,Positive,64,0.673,Loyalty Follow-up,0
+E000611,D040,2025-12-07,Email,Payment,Routine check-in completed; no urgent issues.,Neutral,1,-0.011,VIP Nurture,1
+E000612,D040,2026-02-11,Email,Relationship,Confirmed delivery schedule and updated contact details.,Neutral,13,0.08,Project Push,0
+E000613,D041,2025-04-19,On-site Visit,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,18,0.108,Project Push,0
+E000614,D041,2024-08-24,WhatsApp,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Neutral,51,-0.197,Loyalty Follow-up,0
+E000615,D041,2025-12-17,Email,Complaint,Shared new price list and rebate program; dealer showed interest.,Neutral,67,-0.049,Monthly Promo,0
+E000616,D041,2025-06-10,Phone,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,59,0.868,Project Push,0
+E000617,D041,2025-12-15,On-site Visit,Complaint,Routine check-in completed; no urgent issues.,Positive,38,0.685,VIP Nurture,0
+E000618,D041,2026-01-11,Email,Follow-up,Confirmed delivery schedule and updated contact details.,Neutral,20,0.032,Loyalty Follow-up,0
+E000619,D041,2025-08-24,Email,Payment,Confirmed delivery schedule and updated contact details.,Neutral,9,0.09,VIP Nurture,0
+E000620,D041,2025-10-07,On-site Visit,Promotion,Confirmed delivery schedule and updated contact details.,Needs follow-up,14,-0.514,Loyalty Follow-up,0
+E000621,D041,2024-11-15,On-site Visit,Complaint,Shared new price list and rebate program; dealer showed interest.,Positive,10,0.906,Loyalty Follow-up,0
+E000622,D041,2024-11-24,On-site Visit,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,33,-0.188,Loyalty Follow-up,0
+E000623,D041,2024-06-23,On-site Visit,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,50,-0.455,Project Push,0
+E000624,D041,2025-03-23,WhatsApp,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,58,-0.244,Monthly Promo,0
+E000625,D041,2025-12-02,WhatsApp,Stock Check,Routine check-in completed; no urgent issues.,Positive,35,0.812,Project Push,1
+E000626,D041,2025-05-09,Phone,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Positive,50,0.845,Project Push,1
+E000627,D041,2025-07-28,Phone,Stock Check,Discussed monthly promotion and upcoming stock replenishment.,Neutral,30,-0.01,Project Push,0
+E000628,D041,2025-08-20,Email,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,27,-0.403,Project Push,0
+E000629,D041,2026-01-18,Teams,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,43,-0.544,Project Push,0
+E000630,D041,2025-02-23,Teams,Promotion,Confirmed delivery schedule and updated contact details.,Positive,21,0.726,Monthly Promo,0
+E000631,D041,2024-10-03,Phone,Stock Check,Confirmed delivery schedule and updated contact details.,Neutral,5,0.103,Project Push,0
+E000632,D041,2024-08-22,WhatsApp,Payment,Confirmed delivery schedule and updated contact details.,Positive,38,0.955,Project Push,0
+E000633,D041,2025-08-28,Email,Promotion,Confirmed delivery schedule and updated contact details.,Needs follow-up,28,-0.598,Project Push,0
+E000634,D042,2025-07-04,WhatsApp,Promotion,Routine check-in completed; no urgent issues.,Positive,18,0.649,Loyalty Follow-up,0
+E000635,D042,2025-09-24,On-site Visit,Promotion,Routine check-in completed; no urgent issues.,Needs follow-up,13,-0.428,VIP Nurture,0
+E000636,D042,2024-07-04,Email,Payment,Confirmed delivery schedule and updated contact details.,Neutral,70,0.161,Project Push,0
+E000637,D042,2025-01-01,Phone,Promotion,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,33,-0.323,Monthly Promo,0
+E000638,D042,2024-11-06,Phone,Promotion,Confirmed delivery schedule and updated contact details.,Neutral,9,0.037,Project Push,0
+E000639,D042,2025-09-24,WhatsApp,Payment,Confirmed delivery schedule and updated contact details.,Positive,46,0.599,Project Push,0
+E000640,D042,2025-03-31,Teams,Payment,Confirmed delivery schedule and updated contact details.,Positive,33,0.799,Monthly Promo,0
+E000641,D042,2024-12-23,Teams,Complaint,Confirmed delivery schedule and updated contact details.,Positive,7,0.773,Loyalty Follow-up,0
+E000642,D042,2025-03-08,Email,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,22,-0.399,Loyalty Follow-up,1
+E000643,D043,2024-11-14,WhatsApp,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Positive,46,0.643,VIP Nurture,0
+E000644,D043,2025-06-06,WhatsApp,Stock Check,Routine check-in completed; no urgent issues.,Positive,45,0.9,Monthly Promo,0
+E000645,D043,2024-12-02,Email,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,49,-0.495,Monthly Promo,0
+E000646,D043,2025-07-30,Teams,Follow-up,Discussed monthly promotion and upcoming stock replenishment.,Neutral,35,-0.032,Monthly Promo,0
+E000647,D043,2024-09-26,Teams,Payment,Shared new price list and rebate program; dealer showed interest.,Positive,34,0.938,Loyalty Follow-up,1
+E000648,D043,2024-04-10,Teams,Payment,Confirmed delivery schedule and updated contact details.,Positive,52,0.475,VIP Nurture,1
+E000649,D043,2025-02-18,On-site Visit,Complaint,Routine check-in completed; no urgent issues.,Positive,67,0.73,Loyalty Follow-up,0
+E000650,D043,2025-06-30,Email,Promotion,Confirmed delivery schedule and updated contact details.,Needs follow-up,53,-0.413,Monthly Promo,1
+E000651,D044,2025-03-02,Email,Relationship,Discussed monthly promotion and upcoming stock replenishment.,Positive,19,0.879,Project Push,1
+E000652,D044,2024-07-13,On-site Visit,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,21,-0.481,VIP Nurture,0
+E000653,D044,2025-08-03,On-site Visit,Promotion,Discussed monthly promotion and upcoming stock replenishment.,Neutral,28,-0.007,Monthly Promo,0
+E000654,D044,2025-08-22,Email,Payment,Routine check-in completed; no urgent issues.,Needs follow-up,43,-0.503,Loyalty Follow-up,0
+E000655,D044,2025-04-23,Teams,Payment,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,18,-0.496,VIP Nurture,1
+E000656,D044,2024-06-06,Phone,Complaint,Confirmed delivery schedule and updated contact details.,Neutral,9,0.244,Project Push,1
+E000657,D044,2024-08-18,Email,Stock Check,Confirmed delivery schedule and updated contact details.,Neutral,14,0.138,Project Push,0
+E000658,D044,2024-12-25,WhatsApp,Relationship,Confirmed delivery schedule and updated contact details.,Needs follow-up,38,-0.517,Loyalty Follow-up,0
+E000659,D044,2025-11-10,WhatsApp,Follow-up,Routine check-in completed; no urgent issues.,Positive,51,0.592,Monthly Promo,0
+E000660,D044,2025-09-28,Email,Complaint,Confirmed delivery schedule and updated contact details.,Needs follow-up,17,-0.421,VIP Nurture,0
+E000661,D044,2024-04-18,On-site Visit,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Positive,46,0.442,Project Push,0
+E000662,D045,2024-06-27,Teams,Promotion,Shared new price list and rebate program; dealer showed interest.,Neutral,35,0.009,Loyalty Follow-up,0
+E000663,D045,2024-09-22,Email,Promotion,Confirmed delivery schedule and updated contact details.,Needs follow-up,49,-0.499,Loyalty Follow-up,0
+E000664,D045,2025-09-09,Teams,Stock Check,Confirmed delivery schedule and updated contact details.,Needs follow-up,5,-0.436,Project Push,0
+E000665,D045,2025-07-13,Email,Complaint,Confirmed delivery schedule and updated contact details.,Needs follow-up,31,-0.559,Loyalty Follow-up,0
+E000666,D045,2025-04-15,On-site Visit,Stock Check,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,41,-0.464,Loyalty Follow-up,1
+E000667,D045,2025-11-06,Teams,Complaint,Confirmed delivery schedule and updated contact details.,Needs follow-up,35,-0.555,Loyalty Follow-up,0
+E000668,D045,2024-07-23,Phone,Complaint,Routine check-in completed; no urgent issues.,Positive,68,0.921,VIP Nurture,0
+E000669,D045,2025-06-26,Teams,Relationship,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,19,-0.306,Project Push,1
+E000670,D045,2026-02-08,WhatsApp,Complaint,Positive feedback on last delivery; open to cross-sell promotions.,Neutral,69,-0.04,Project Push,0
+E000671,D045,2025-09-24,Teams,Payment,Discussed monthly promotion and upcoming stock replenishment.,Positive,31,0.785,Monthly Promo,0
+E000672,D045,2025-07-18,On-site Visit,Relationship,Routine check-in completed; no urgent issues.,Needs follow-up,42,-0.457,Loyalty Follow-up,1
+E000673,D045,2025-02-01,On-site Visit,Follow-up,Confirmed delivery schedule and updated contact details.,Neutral,29,0.064,Monthly Promo,0
+E000674,D045,2024-10-29,Email,Complaint,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,45,-0.515,VIP Nurture,0
+E000675,D045,2025-05-06,WhatsApp,Complaint,Routine check-in completed; no urgent issues.,Needs follow-up,58,-0.631,VIP Nurture,1
+E000676,D045,2024-11-09,Phone,Relationship,Routine check-in completed; no urgent issues.,Needs follow-up,67,-0.402,Project Push,0
+E000677,D045,2025-03-16,Teams,Follow-up,Shared new price list and rebate program; dealer showed interest.,Positive,57,0.818,Monthly Promo,0
+E000678,D045,2025-11-13,Teams,Payment,Discussed monthly promotion and upcoming stock replenishment.,Needs follow-up,38,-0.405,Loyalty Follow-up,1
+E000679,D045,2024-06-21,On-site Visit,Relationship,Confirmed delivery schedule and updated contact details.,Positive,23,0.812,Project Push,0
+E000680,D045,2024-04-24,WhatsApp,Payment,Discussed monthly promotion and upcoming stock replenishment.,Neutral,69,0.053,VIP Nurture,0
+E000681,D005_DUP,2024-05-19,On-site Visit,Complaint,Confirmed delivery schedule and updated contact details.,Needs follow-up,54,-0.226,Loyalty Follow-up,1
+E000682,D005_DUP,2025-06-10,Teams,Complaint,Shared new price list and rebate program; dealer showed interest.,Positive,62,0.734,Monthly Promo,0
+E000683,D005_DUP,2025-04-18,On-site Visit,Stock Check,Routine check-in completed; no urgent issues.,Needs follow-up,58,-0.254,Project Push,0
+E000684,D005_DUP,2025-10-04,Email,Stock Check,Routine check-in completed; no urgent issues.,Positive,11,0.716,Loyalty Follow-up,0
+E000685,D005_DUP,2026-02-14,Phone,Complaint,Confirmed delivery schedule and updated contact details.,Needs follow-up,55,-0.582,VIP Nurture,0
+E000686,D005_DUP,2025-05-10,WhatsApp,Follow-up,Routine check-in completed; no urgent issues.,Needs follow-up,54,-0.32,Monthly Promo,0
+E000687,D012_DUP,2025-11-20,WhatsApp,Complaint,Routine check-in completed; no urgent issues.,Needs follow-up,31,-0.346,VIP Nurture,1
+E000688,D012_DUP,2024-08-07,On-site Visit,Complaint,Shared new price list and rebate program; dealer showed interest.,Needs follow-up,41,-0.403,Loyalty Follow-up,0
+E000689,D012_DUP,2025-02-17,WhatsApp,Complaint,Confirmed delivery schedule and updated contact details.,Needs follow-up,10,-0.378,Project Push,1
+E000690,D012_DUP,2025-06-11,Teams,Follow-up,Routine check-in completed; no urgent issues.,Needs follow-up,60,-0.381,Loyalty Follow-up,1
+E000691,D031_DUP,2025-03-02,Teams,Stock Check,Routine check-in completed; no urgent issues.,Positive,59,0.883,Monthly Promo,0
+E000692,D031_DUP,2024-05-14,On-site Visit,Follow-up,Confirmed delivery schedule and updated contact details.,Positive,43,0.68,VIP Nurture,0
+E000693,D031_DUP,2025-02-01,Email,Complaint,Discussed monthly promotion and upcoming stock replenishment.,Neutral,56,-0.04,Loyalty Follow-up,0
+E000694,D031_DUP,2024-06-11,Teams,Payment,Confirmed delivery schedule and updated contact details.,Positive,58,0.78,VIP Nurture,1
+E000695,D031_DUP,2025-04-24,Phone,Payment,Shared new price list and rebate program; dealer showed interest.,Positive,19,0.722,Project Push,0
+E000696,D031_DUP,2024-11-09,Teams,Stock Check,Confirmed delivery schedule and updated contact details.,Needs follow-up,20,-0.508,VIP Nurture,0
